@@ -234,3 +234,7 @@ There is one more detail using two additional macros:
 Also one more word to `KOKKOSKERNELS_IMPL_COMPILE_LIBRARY`. This macro is always defined as false, except inside the auto generated ETI cpp files. 
 
 ### The Auto-Generation Scripts
+TODO: Genereation scripts for blas, sparse and graph. 
+      Blas --> depends on only scalar_t 
+      sparse --> scalar_t, ordinal_t, offset_t
+      graph --> ordinal_t, offset_t
