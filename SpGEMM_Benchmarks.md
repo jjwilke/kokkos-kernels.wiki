@@ -1,3 +1,5 @@
+
+*  [Setting up and replicating results on KNLs](knl_configure)
 ### 1. Set up Kokkos
 
 You can use the latest version of Kokkos. The experiments of the paper "Multi-threaded Sparse Matrix-Matrix Multiplication for Many-Core and GPU Architectures" uses kokkos-version: 2.04.04
