@@ -29,7 +29,7 @@ cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels/example/buildlib
 vi compileKokkosKernels.sh
 ```
 
-Below is the example of compileKokkosKernels.sh for KNLs. 
+Below is the example of compileKokkosKernels.sh for Power8 with OpenMP execution space. 
 ```
 KOKKOS_PATH=${HOME}/kokkoskernels_spgemm_benchmark/kokkos #path to kokkos source
 KOKKOSKERNELS_SCALARS='double' #we only need double
@@ -39,10 +39,10 @@ KOKKOSKERNELS_OFFSETS=int #offset types to instantiate
 KOKKOSKERNELS_PATH=${HOME}/kokkoskernels_spgemm_benchmark/kokkos-kernels #path to kokkos-kernels top directory.
 KOKKOSKERNELS_OPTIONS=eti-only #options for kokkoskernels  
 CXXFLAGS="-Wall -pedantic -Werror -O3 -g -Wshadow -Wsign-compare -Wignored-qualifiers -Wempty-body -Wclobbered -Wuninitialized"
-CXX=icpc
+CXX=g++
 KOKKOS_DEVICES=OpenMP #we only need openmp execution space.
-KOKKOS_ARCHS=KNL        #!!!!!!!!!!!!!!!!!!specify the architecture for compilation!!!!!!!!!!!!!!!!!!!
-KOKKOSKERNELS_TPLS=mkl #if you want to be able to run mkl functionalities as well. otherwise place "".
+KOKKOS_ARCHS=Power8        #!!!!!!!!!!!!!!!!!!specify the architecture for compilation!!!!!!!!!!!!!!!!!!!
+KOKKOSKERNELS_TPLS="" 
 
 ../../scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --with-scalars=${KOKKOSKERNELS_SCALARS} --with-ordinals=${KOKKOSKERNELS_ORDINALS} --with-offsets=${KOKKOSKERNELS_OFFSETS} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX} --with-options=${KOKKOSKERNELS_OPTIONS}  --cxxflags="${CXXFLAGS}" --with-tpls=${KOKKOSKERNELS_TPLS}
 ```
