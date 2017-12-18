@@ -67,7 +67,10 @@ Below we show how to run benchmarks using KNL-CACHE mode.
  - Download a UFL sparse matrix. We are showing it on audikw_1 in this example. 
  - Each is run 6 times, which can be changed using "repeat" keyword ("repeat 15" to repeat 15 times.) 
  - First run is always discarded as warm-up. For each algorithm below, we run from 64 to 256 threads. 
-
+ - I am using ".bin" files below for faster I/O handles. ".mtx" files can also be used, based on the suffix correct reader will be called. But for faster experimenting, you can use KokkosKernels_MatrixConverter.exe as below for converint mtx files to bin files.
+```
+./KokkosKernels_MatrixConverter.exe in_mtx audikw_1.mtx out_mtx audikw_1.bin
+```
  - Set the environment variables, go to the executables folder. 
 ```
 export OMP_PROC_BIND=spread 
