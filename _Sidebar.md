@@ -11,3 +11,8 @@
 * ### **[[Blocked BLAS|BlockedBLAS]]**
 ## **[[SPARSE|SPARSE]]**
 ## **[[GRAPH|GRAPH]]**
+
+# **[[Benchmarks|Benchmarks]]**
+* ## **[[BLAS|Benchmarks::BLAS]]**
+* ## **[[SPARSE|Benchmarks::SPARSE]]**
+* ## **[[GRAPH|Benchmarks::GRAPH]]**
