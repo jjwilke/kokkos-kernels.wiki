@@ -1,3 +1,2 @@
-
-
-* [SpGEMM Benchmarks](SpGEMM Benchmarks)
+Sparse Functionality Benchmarks
+*  [SpGEMM Benchmarks](SpGEMM_Benchmarks)
