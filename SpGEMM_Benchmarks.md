@@ -1,7 +1,72 @@
+# KNL Benchmark
+This benchmark includes comparison of 
+* KokkosKernels methods
+    - KKSpGEMM (default algorithm in KokkosKernels)
+    - KKMEM
+    - KKDENSE 
+* MKL methods: (intel-18.0.128)
+    - MKL-INS: mkl-inspector executor.
+    - MKL7: two-phase mkl with no sorting option:7
+    - MKL8: two-phase mkl with output sorting option:8
 
-*  [KNL Benchmarks](KNL_BENCHMARK)
+The comparison is performed for both KNL's cache mode, and flat ddr memory. All experiments use quadrant mode that has single NUMA domain. All runtimes correspond to the runtime of "NoReuse" case where both symbolic and numeric phases are executed.
 
-*  [Power8 Benchmarks](POWER8_BENCHMARK)
+### Setting up the compilation and run time parameters:  
+*  [Setting up and replicating results on KNLs](knl_configure): Explains how the experiments are compiled and run with cache-mode. 
+Same procedure can be followed to run on flat-ddr. Only changes required are:
+    - Node-allocation: allocate node in flat memory mode.
+    - Run with "numactl --membind 0 executable ..." to skip the use of MCDRAM.
+### Experiments on Flat DDR memory mode
 
-*  [P100 Benchmarks](P100_BENCHMARK)
+*  [KNL DDR RAW TABLE](figures/spgemm_benchmark/knl-ddr-table.xlsx): gives a table including the runtimes of the 6 methods on 83 multiplications. For each matrix, table gives the best runtime of the method among different number of threads. Last 6 column gives the number of threads that the method achieved the best performance. For example, all methods achieve the best runtime for audikw_1 with 128 threads except MKL8 on DDR. 
+*  [KNL DDR Performance Profile](figures/spgemm_benchmark/knl_ddr.pdf): gives the performance profiles of the algorithms for KNL's with flat ddr. For a given x, the y value indicates the number of problem cases, for which a method is less than x times slower than the best result achieved with any method for each individual problem. The max value of y at x=1 is the number of problem cases for which a method achieved the best performance. The x value for which y=83 is the largest slowdown a method showed over any problem, compared with the best observed performance for that problem over all methods. 
+
+### Experiments on Cache mode
+*  [KNL CACHE MODE - RAW TABLE](figures/spgemm_benchmark/knl-cache-table.xlsx): gives the same table as above for cache-mode.
+*  [KNL CACHE MODE - Performance Profile](figures/spgemm_benchmark/knl_cache.pdf): gives the performance profiles of the algorithms for KNL's with cache mode.
+
+
+# Power8 Benchmark
+This benchmark includes comparison of 
+* KokkosKernels methods
+    - KKSpGEMM (default algorithm in KokkosKernels)
+    - KKMEM
+    - KKDENSE 
+* viennaCL OpenMP spgemm methods (v. 1.7.1). 
+
+All runtimes correspond to the runtime of "NoReuse" case where both symbolic and numeric phases are executed.
+
+### Setting up the compilation and run time parameters:  
+*  [Setting up and replicating results on Power8 CPUs](power8_configure): Explains how the experiments are compiled and run. 
+
+### Experiment Resuts
+*  [Power8 RAW TABLE](figures/spgemm_benchmark/power8-table.xlsx): gives a table including the runtimes of the 6 methods on 83 multiplications for Power8.
+
+*  [Power8 Performance Profile](figures/spgemm_benchmark/power8.pdf): gives the performance profiles of the algorithms for Power8.
+
+
+# P100 Benchmark
+This benchmark includes comparison of 
+* KokkosKernels methods
+    - KKSpGEMM (default algorithm in KokkosKernels)
+    - KKMEM
+    - KKLP 
+* viennaCL Cuda Implementation (v. 1.7.1)
+* cuSPARSE (cuda-8)
+* Nsparse: (v-1.2 July, 2017)
+
+All runtimes correspond to the runtime of "NoReuse" case where both symbolic and numeric phases are executed.
+
+### Setting up the compilation and run time parameters:  
+*  [Setting up and replicating results on P100 GPUs](p100_configure): Explains how the experiments are compiled and run with P100 GPUs. 
+
+### Experiment Results on Flat DDR memory mode
+
+*  [P100 RAW TABLE](figures/spgemm_benchmark/P100-table.xlsx): gives a table including the runtimes of the 6 methods on 81 multiplications. 
+
+*  [P100 Performance Profile](figures/spgemm_benchmark/p100.pdf): gives the performance profiles of the algorithms for P100 GPUs.
+
+*  [KKSPGEMM Speedup w.r.t. Nsparse](figures/spgemm_benchmark/quantile.pdf): gives the speedup of KKSPGEMM w.r.t. Nsparse. Each bar show the geometric mean of the 10 multiplication that is sorted based on FLOPs.
+
+
 
