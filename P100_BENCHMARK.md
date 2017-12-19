@@ -17,5 +17,7 @@ All runtimes correspond to the runtime of "NoReuse" case where both symbolic and
 
 *  [P100 RAW TABLE](figures/spgemm_benchmark/P100-table.xlsx): gives a table including the runtimes of the 6 methods on 81 multiplications. 
 
+*  [P100 Performance Profile](figures/spgemm_benchmark/p100.pdf): gives the performance profiles of the algorithms for P100 GPUs.
+
 *  [P100 Performance Profile](figures/spgemm_benchmark/quantile.pdf): gives the speedup of KKSPGEMM w.r.t. Nsparse. Each bar show the geometric mean of the 10 multiplication that is sorted based on FLOPs.
 
