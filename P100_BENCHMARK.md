@@ -75,7 +75,7 @@ export OMP_PROC_BIND=spread
 export OMP_PLACES=threads
 cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels/example/buildlib/perf_test
 ```
-##### Running default algorithm: KKSPGEMM. Best Runtime: ~0.82 seconds
+##### Running default algorithm: KKSPGEMM. Runtime: ~0.82 seconds
 ```
 bash-4.2$ ./KokkosSparse_spgemm.exe cuda 0 amtx  audikw_1.bin 
 B is not provided. Multiplying AxA.
@@ -94,7 +94,7 @@ mm_time:0.819986 symbolic_time:0.180096 numeric_time:0.63989
 mm_time:0.820145 symbolic_time:0.180194 numeric_time:0.639951
 ```
 
-##### Running KKLP. Best Runtime: ~0.82 seconds
+##### Running KKLP. Runtime: ~0.82 seconds
 ```
 bash-4.2$  ./KokkosSparse_spgemm.exe cuda 0 amtx  audikw_1.bin algorithm kklp
 B is not provided. Multiplying AxA.
@@ -113,7 +113,7 @@ mm_time:0.820358 symbolic_time:0.180384 numeric_time:0.639974
 mm_time:0.815298 symbolic_time:0.174672 numeric_time:0.640626
 
 ```
-##### Running KKMEM. Best Runtime: ~1.26 seconds
+##### Running KKMEM. Runtime: ~1.26 seconds
 
 ```
 bash-4.2$  ./KokkosSparse_spgemm.exe cuda 0 amtx  audikw_1.bin algorithm kkmem
@@ -134,7 +134,7 @@ mm_time:1.26511 symbolic_time:0.206649 numeric_time:1.05846
 
 ```
 
-##### Running cuSPARSE. Best Runtime: ~2.05 seconds
+##### Running cuSPARSE. Runtime: ~2.05 seconds
 
 ```
 bash-4.2$  ./KokkosSparse_spgemm.exe cuda 0 amtx audikw_1.bin algorithm cusparse
