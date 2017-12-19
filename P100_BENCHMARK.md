@@ -42,7 +42,7 @@ CXXFLAGS="-Wall -pedantic -Werror -O3 -g -Wshadow -Wsign-compare -Wignored-quali
 CXX=g++
 KOKKOS_DEVICES=OpenMP,Cuda  #we need both cuda and openmp/serial execution space.
 KOKKOS_ARCHS=Pascal60,Power8
-KOKKOSKERNELS_TPLS="" 
+KOKKOSKERNELS_TPLS="cusparse" ###to enable cusparse 
 
 ../../scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --with-scalars=${KOKKOSKERNELS_SCALARS} --with-ordinals=${KOKKOSKERNELS_ORDINALS} --with-offsets=${KOKKOSKERNELS_OFFSETS} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX} --with-options=${KOKKOSKERNELS_OPTIONS}  --cxxflags="${CXXFLAGS}" --with-tpls=${KOKKOSKERNELS_TPLS}
 ```
@@ -134,3 +134,22 @@ mm_time:1.26511 symbolic_time:0.206649 numeric_time:1.05846
 
 ```
 
+##### Running cuSPARSE. Best Runtime: ~2.05 seconds
+
+```
+bash-4.2$  ./KokkosSparse_spgemm.exe cuda 0 amtx audikw_1.bin algorithm cusparse
+B is not provided. Multiplying AxA.
+macro  KOKKOS_ENABLE_CUDA      : defined
+macro  CUDA_VERSION          = 8000 = version 8.0
+Kokkos::Cuda[ 0 ] Tesla P100-SXM2-16GB capability 6.0, Total Global Memory: 15.89 G, Shared Memory per Block: 48 K : Selected
+Kokkos::Cuda[ 1 ] Tesla P100-SXM2-16GB capability 6.0, Total Global Memory: 15.89 G, Shared Memory per Block: 48 K
+Kokkos::Cuda[ 2 ] Tesla P100-SXM2-16GB capability 6.0, Total Global Memory: 15.89 G, Shared Memory per Block: 48 K
+Kokkos::Cuda[ 3 ] Tesla P100-SXM2-16GB capability 6.0, Total Global Memory: 15.89 G, Shared Memory per Block: 48 K
+Using A matrix for B as well
+mm_time:2.54251 symbolic_time:0.826121 numeric_time:1.71639
+mm_time:2.05222 symbolic_time:0.334994 numeric_time:1.71723
+mm_time:2.05029 symbolic_time:0.334889 numeric_time:1.71541
+mm_time:2.05034 symbolic_time:0.33488 numeric_time:1.71546
+mm_time:2.05032 symbolic_time:0.335036 numeric_time:1.71528
+mm_time:2.05113 symbolic_time:0.334912 numeric_time:1.71622
+```
