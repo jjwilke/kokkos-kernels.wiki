@@ -1,3 +1,27 @@
-*  [Setting up and replicating results on KNLs](knl_configure)
-*  [KNL CACHE MODE](KNL-CACHE-MODE)
-*  [KNL FLAT DDR MODE](KNL-FLAT-DDR-MODE)
+### KNL Benchmark
+This benchmark includes comparison of 
+* KokkosKernels methods
+    - KKSpGEMM (default algorithm in KokkosKernels)
+    - KKMEM
+    - KKDENSE 
+* MKL methods:
+    - MKL-INS: mkl-inspector executor.
+    - MKL7: two-phase mkl with no sorting option:7
+    - MKL8: two-phase mkl with output sorting option:8
+
+The comparison is performed for both KNL's cache mode, and flat ddr memory. All experiments use quadrant mode that has single NUMA domain. All runtimes correspond to the runtime of "NoReuse" case where both symbolic and numeric phases are executed.
+
+### Setting up the compilation and run time parameters:  
+*  [Setting up and replicating results on KNLs](knl_configure): Explains how the experiments are compiled and run with cache-mode. 
+Same procedure can be followed to run on flat-ddr. Only changes required are:
+    - Node-allocation: allocate node in flat memory mode.
+    - Run with "numactl --membind 0 executable ..." to skip the use of MCDRAM.
+### Experiments on Flat DDR memory mode
+
+*  [KNL DDR RAW TABLE](figures/spgemm_benchmark/knl-ddr-table.xlsx): gives a table including the runtimes of the 6 methods on 83 multiplications. For each matrix, table gives the best runtime of the method among different number of threads. Last 6 column gives the number of threads that the method achieved the best performance. For example, all methods achieve the best runtime for audikw_1 with 128 threads except MKL8 on DDR. 
+*  [KNL DDR Performance Profile](figures/spgemm_benchmark/knl_ddr.pdf): gives the performance profiles of the algorithms for KNL's with flat ddr. For a given x, the y value indicates the number of problem cases, for which a method is less than x times slower than the best result achieved with any method for each individual problem. The max value of y at x=1 is the number of problem cases for which a method achieved the best performance. The x value for which y=83 is the largest slowdown a method showed over any problem, compared with the best observed performance for that problem over all methods. 
+
+### Experiments on Cache mode
+*  [KNL CACHE MODE - RAW TABLE](figures/spgemm_benchmark/knl-cache-table.xlsx): gives the same table as above for cache-mode.
+*  [KNL CACHE MODE - Performance Profile](figures/spgemm_benchmark/knl_cache.pdf): gives the performance profiles of the algorithms for KNL's with cache mode.
+
