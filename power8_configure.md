@@ -189,3 +189,21 @@ mm_time:1.02448 symbolic_time:0.164188 numeric_time:0.860296
 mm_time:1.02984 symbolic_time:0.164721 numeric_time:0.865115
 
 ```
+
+
+#### Changing KKSPGEMM cut-off to 1M to use dense accumulators: 
+All benchmarks use the cut-off for dense accumulators as 250k. Below shows an example of how to change it. 
+```
+bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe openmp 64 amtx  audikw_1.bin DENSEACCMAX 1000000 
+B is not provided. Multiplying AxA.
+Kokkos::OpenMP thread_pool_topology[ 1 x 64 x 1 ]
+Using A matrix for B as well
+mm_time:1.01432 symbolic_time:0.162636 numeric_time:0.851682
+mm_time:1.02273 symbolic_time:0.162844 numeric_time:0.859891
+mm_time:1.01914 symbolic_time:0.16215 numeric_time:0.85699
+mm_time:1.01352 symbolic_time:0.162267 numeric_time:0.851249
+mm_time:1.01632 symbolic_time:0.162973 numeric_time:0.85335
+mm_time:1.01611 symbolic_time:0.163853 numeric_time:0.852255
+
+
+```
