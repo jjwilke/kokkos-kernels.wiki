@@ -4,7 +4,7 @@ This benchmark includes comparison of
     - KKSpGEMM (default algorithm in KokkosKernels)
     - KKMEM
     - KKDENSE 
-* MKL methods:
+* MKL methods: (intel-18.0.128)
     - MKL-INS: mkl-inspector executor.
     - MKL7: two-phase mkl with no sorting option:7
     - MKL8: two-phase mkl with output sorting option:8
