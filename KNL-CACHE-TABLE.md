@@ -1,4 +1,4 @@
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -105,8 +105,6 @@ td
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;}
 -->
-</style>
-</head>
 
 <body link="#0563C1" vlink="#954F72">
 
