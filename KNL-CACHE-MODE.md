@@ -1,4 +1,4 @@
-*  [KNL CACHE RAW TABLE](figures/spgemm_benchmark/knl-cache-table.xlsx)
-*  [KNL CACHE Performance Profile](figures/spgemm_benchmark/knl_cache.pdf)
+*  [KNL CACHE MODE - RAW TABLE](figures/spgemm_benchmark/knl-cache-table.xlsx)
+*  [KNL CACHE MODE - Performance Profile](figures/spgemm_benchmark/knl_cache.pdf)
 
 
