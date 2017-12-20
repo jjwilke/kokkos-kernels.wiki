@@ -66,7 +66,7 @@ make build-test -j
  - First run is always discarded as warm-up. For each algorithm below, we run for [32, 64, 128] threads. 
  - I am using ".bin" files below for faster I/O handles. ".mtx" files can also be used, based on the suffix correct reader will be called. But for faster experimenting, you can use KokkosKernels_MatrixConverter.exe as below for converint mtx files to bin files.
 ```
-./KokkosKernels_MatrixConverter.exe in_mtx audikw_1.mtx out_mtx audikw_1.bin
+./KokkosKernels_MatrixConverter.exe --in_mtx audikw_1.mtx --out_mtx audikw_1.bin
 ```
  - Set the environment variables, go to the executables folder. 
 ```
@@ -76,7 +76,7 @@ cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels/example/buildlib/perf_tes
 ```
 ##### Running default algorithm: KKSPGEMM. Best Runtime: ~1.38 seconds
 ```
-bash-4.2$ OMP_NUM_THREADS=32 ./KokkosSparse_spgemm.exe openmp 32 amtx  audikw_1.bin 
+bash-4.2$ OMP_NUM_THREADS=32 ./KokkosSparse_spgemm.exe --openmp 32 --amtx  audikw_1.bin 
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 32 x 1 ]
 Using A matrix for B as well
@@ -87,7 +87,7 @@ mm_time:1.59754 symbolic_time:0.190363 numeric_time:1.40718
 mm_time:1.59503 symbolic_time:0.191396 numeric_time:1.40363
 mm_time:1.59607 symbolic_time:0.190068 numeric_time:1.406
 
-bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe openmp 64 amtx  audikw_1.bin 
+bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe --openmp 64 --amtx  audikw_1.bin 
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 64 x 1 ]
 Using A matrix for B as well
@@ -98,7 +98,7 @@ mm_time:1.3904 symbolic_time:0.162324 numeric_time:1.22808
 mm_time:1.38424 symbolic_time:0.162419 numeric_time:1.22182
 mm_time:1.38652 symbolic_time:0.163269 numeric_time:1.22325
 
-bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe openmp 128 amtx  audikw_1.bin 
+bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe --openmp 128 --amtx  audikw_1.bin 
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 128 x 1 ]
 Using A matrix for B as well
@@ -112,7 +112,7 @@ mm_time:1.48719 symbolic_time:0.164453 numeric_time:1.32274
 
 ##### Running KKMEM. Best Runtime: ~1.43 seconds
 ```
-bash-4.2$ OMP_NUM_THREADS=32 ./KokkosSparse_spgemm.exe openmp 32 amtx  audikw_1.bin algorithm kkmem
+bash-4.2$ OMP_NUM_THREADS=32 ./KokkosSparse_spgemm.exe --openmp 32 --amtx  audikw_1.bin --algorithm kkmem
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 32 x 1 ]
 Using A matrix for B as well
@@ -125,7 +125,7 @@ mm_time:1.65199 symbolic_time:0.239364 numeric_time:1.41262
 
 
 
-bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe openmp 64 amtx  audikw_1.bin algorithm kkmem
+bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe --openmp 64 --amtx  audikw_1.bin --algorithm kkmem
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 64 x 1 ]
 Using A matrix for B as well
@@ -136,7 +136,7 @@ mm_time:1.43231 symbolic_time:0.208167 numeric_time:1.22414
 mm_time:1.43156 symbolic_time:0.20821 numeric_time:1.22335
 mm_time:1.42862 symbolic_time:0.208559 numeric_time:1.22006
 
-bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe openmp 128 amtx  audikw_1.bin algorithm kkmem
+bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe --openmp 128 --amtx  audikw_1.bin --algorithm kkmem
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 128 x 1 ]
 Using A matrix for B as well
@@ -152,7 +152,7 @@ mm_time:1.52877 symbolic_time:0.210408 numeric_time:1.31837
 ##### Running KKDENSE. Best Runtime: ~1.02 seconds
 
 ```
-bash-4.2$  OMP_NUM_THREADS=32 ./KokkosSparse_spgemm.exe openmp 32 amtx  audikw_1.bin algorithm kkdense
+bash-4.2$  OMP_NUM_THREADS=32 ./KokkosSparse_spgemm.exe --openmp 32 --amtx  audikw_1.bin --algorithm kkdense
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 32 x 1 ]
 Using A matrix for B as well
@@ -164,7 +164,7 @@ mm_time:1.10026 symbolic_time:0.189717 numeric_time:0.910541
 mm_time:1.10042 symbolic_time:0.190201 numeric_time:0.910215
 
 
-bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe openmp 64 amtx  audikw_1.bin algorithm kkdense
+bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe --openmp 64 --amtx  audikw_1.bin --algorithm kkdense
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 64 x 1 ]
 Using A matrix for B as well
@@ -177,7 +177,7 @@ mm_time:1.02057 symbolic_time:0.162479 numeric_time:0.858087
 
 
 
-bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe openmp 128 amtx  audikw_1.bin algorithm kkdense
+bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe --openmp 128 --amtx  audikw_1.bin --algorithm kkdense
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 128 x 1 ]
 Using A matrix for B as well
@@ -194,7 +194,7 @@ mm_time:1.02984 symbolic_time:0.164721 numeric_time:0.865115
 #### Changing KKSPGEMM cut-off to 1M to use dense accumulators: 
 All benchmarks use the cut-off for dense accumulators as 250k. Below shows an example of how to change it. 
 ```
-bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe openmp 64 amtx  audikw_1.bin DENSEACCMAX 1000000 
+bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe --openmp 64 --amtx  audikw_1.bin --DENSEACCMAX 1000000 
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 64 x 1 ]
 Using A matrix for B as well

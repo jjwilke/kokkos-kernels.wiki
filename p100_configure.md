@@ -67,7 +67,7 @@ make build-test -j
  - First run is always discarded as warm-up. For each algorithm below, we run for [32, 64, 128] threads. 
  - I am using ".bin" files below for faster I/O handles. ".mtx" files can also be used, based on the suffix correct reader will be called. But for faster experimenting, you can use KokkosKernels_MatrixConverter.exe as below for converint mtx files to bin files.
 ```
-./KokkosKernels_MatrixConverter.exe in_mtx audikw_1.mtx out_mtx audikw_1.bin
+./KokkosKernels_MatrixConverter.exe --in_mtx audikw_1.mtx --out_mtx audikw_1.bin
 ```
  - Set the environment variables, go to the executables folder. 
 ```
@@ -77,7 +77,7 @@ cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels/example/buildlib/perf_tes
 ```
 ##### Running default algorithm: KKSPGEMM. Runtime: ~0.82 seconds
 ```
-bash-4.2$ ./KokkosSparse_spgemm.exe cuda 0 amtx  audikw_1.bin 
+bash-4.2$ ./KokkosSparse_spgemm.exe cuda 0 --amtx  audikw_1.bin 
 B is not provided. Multiplying AxA.
 macro  KOKKOS_ENABLE_CUDA      : defined
 macro  CUDA_VERSION          = 8000 = version 8.0
@@ -96,7 +96,7 @@ mm_time:0.820145 symbolic_time:0.180194 numeric_time:0.639951
 
 ##### Running KKLP. Runtime: ~0.82 seconds
 ```
-bash-4.2$  ./KokkosSparse_spgemm.exe cuda 0 amtx  audikw_1.bin algorithm kklp
+bash-4.2$  ./KokkosSparse_spgemm.exe cuda 0 --amtx  audikw_1.bin --algorithm kklp
 B is not provided. Multiplying AxA.
 macro  KOKKOS_ENABLE_CUDA      : defined
 macro  CUDA_VERSION          = 8000 = version 8.0
@@ -116,7 +116,7 @@ mm_time:0.815298 symbolic_time:0.174672 numeric_time:0.640626
 ##### Running KKMEM. Runtime: ~1.26 seconds
 
 ```
-bash-4.2$  ./KokkosSparse_spgemm.exe cuda 0 amtx  audikw_1.bin algorithm kkmem
+bash-4.2$  ./KokkosSparse_spgemm.exe cuda 0 --amtx  audikw_1.bin --algorithm kkmem
 B is not provided. Multiplying AxA.
 macro  KOKKOS_ENABLE_CUDA      : defined
 macro  CUDA_VERSION          = 8000 = version 8.0
@@ -137,7 +137,7 @@ mm_time:1.26511 symbolic_time:0.206649 numeric_time:1.05846
 ##### Running cuSPARSE. Runtime: ~2.05 seconds
 
 ```
-bash-4.2$  ./KokkosSparse_spgemm.exe cuda 0 amtx audikw_1.bin algorithm cusparse
+bash-4.2$  ./KokkosSparse_spgemm.exe cuda 0 --amtx audikw_1.bin --algorithm cusparse
 B is not provided. Multiplying AxA.
 macro  KOKKOS_ENABLE_CUDA      : defined
 macro  CUDA_VERSION          = 8000 = version 8.0
