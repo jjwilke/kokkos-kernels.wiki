@@ -20,9 +20,7 @@ Same procedure can be followed to run on flat-ddr. Only changes required are:
 
 *  [KNL DDR RAW TABLE](figures/spgemm_benchmark/knl-ddr-table.xlsx): gives a table including the runtimes of the 6 methods on 83 multiplications. For each matrix, table gives the best runtime of the method among different number of threads. Last 6 column gives the number of threads that the method achieved the best performance. For example, all methods achieve the best runtime for audikw_1 with 128 threads except MKL8 on DDR. 
 
-![KNL DDR Performance Profile](figures/spgemm_benchmark/knl_ddr.png)
-
-*  [KNL DDR Performance Profile](figures/spgemm_benchmark/knl_ddr.pdf): gives the performance profiles of the algorithms for KNL's with flat ddr. For a given x, the y value indicates the number of problem cases, for which a method is less than x times slower than the best result achieved with any method for each individual problem. The max value of y at x=1 is the number of problem cases for which a method achieved the best performance. The x value for which y=83 is the largest slowdown a method showed over any problem, compared with the best observed performance for that problem over all methods. 
+*  ![KNL DDR Performance Profile](figures/spgemm_benchmark/knl_ddr.pdf): gives the performance profiles of the algorithms for KNL's with flat ddr. For a given x, the y value indicates the number of problem cases, for which a method is less than x times slower than the best result achieved with any method for each individual problem. The max value of y at x=1 is the number of problem cases for which a method achieved the best performance. The x value for which y=83 is the largest slowdown a method showed over any problem, compared with the best observed performance for that problem over all methods. 
 
 ### Experiments on Cache mode
 *  [KNL CACHE MODE - RAW TABLE](figures/spgemm_benchmark/knl-cache-table.xlsx): gives the same table as above for cache-mode.
