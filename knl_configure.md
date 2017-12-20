@@ -69,7 +69,7 @@ Below we show how to run benchmarks using KNL-CACHE mode.
  - First run is always discarded as warm-up. For each algorithm below, we run from 64 to 256 threads. 
  - I am using ".bin" files below for faster I/O handles. ".mtx" files can also be used, based on the suffix correct reader will be called. But for faster experimenting, you can use KokkosKernels_MatrixConverter.exe as below for converint mtx files to bin files.
 ```
-./KokkosKernels_MatrixConverter.exe in_mtx audikw_1.mtx out_mtx audikw_1.bin
+./KokkosKernels_MatrixConverter.exe --in_mtx audikw_1.mtx --out_mtx audikw_1.bin
 ```
  - Set the environment variables, go to the executables folder. 
 ```
@@ -79,7 +79,7 @@ cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels/example/buildlib/perf_tes
 ```
 ##### Running default algorithm: KKSPGEMM. Best Runtime: ~1.37 seconds
 ```
-bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe openmp 64 amtx  audikw_1.bin 
+bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe --openmp 64 --amtx  audikw_1.bin 
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 64 x 1 ]
 Using A matrix for B as well
@@ -90,7 +90,7 @@ mm_time:2.47479 symbolic_time:0.322538 numeric_time:2.15225
 mm_time:2.47393 symbolic_time:0.322712 numeric_time:2.15122
 mm_time:2.47576 symbolic_time:0.322544 numeric_time:2.15321
 
-bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe openmp 128 amtx  audikw_1.bin 
+bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe --openmp 128 --amtx  audikw_1.bin 
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 128 x 1 ]
 Using A matrix for B as well
@@ -101,7 +101,7 @@ mm_time:1.59248 symbolic_time:0.210353 numeric_time:1.38213
 mm_time:1.59114 symbolic_time:0.210148 numeric_time:1.38099
 mm_time:1.59152 symbolic_time:0.209913 numeric_time:1.38161
 
-bash-4.2$ OMP_NUM_THREADS=256 ./KokkosSparse_spgemm.exe openmp 256 amtx  audikw_1.bin 
+bash-4.2$ OMP_NUM_THREADS=256 ./KokkosSparse_spgemm.exe --openmp 256 --amtx  audikw_1.bin 
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 256 x 1 ]
 Using A matrix for B as well
@@ -115,7 +115,7 @@ mm_time:1.36552 symbolic_time:0.196207 numeric_time:1.16932
 
 ##### Running KKMEM. Best Runtime: ~1.42 seconds
 ```
-bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe openmp 64 amtx  audikw_1.bin  algorithm kkmem
+bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe --openmp 64 --amtx  audikw_1.bin  --algorithm kkmem
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 64 x 1 ]
 Using A matrix for B as well
@@ -126,7 +126,7 @@ mm_time:2.61537 symbolic_time:0.466099 numeric_time:2.14927
 mm_time:2.61856 symbolic_time:0.470032 numeric_time:2.14853
 mm_time:2.61432 symbolic_time:0.466054 numeric_time:2.14827
 
-bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe openmp 128 amtx  audikw_1.bin  algorithm kkmem
+bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe --openmp 128 --amtx  audikw_1.bin  --algorithm kkmem
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 128 x 1 ]
 Using A matrix for B as well
@@ -137,7 +137,7 @@ mm_time:1.69087 symbolic_time:0.306877 numeric_time:1.38399
 mm_time:1.68863 symbolic_time:0.306124 numeric_time:1.3825
 mm_time:1.68767 symbolic_time:0.305851 numeric_time:1.38182
 
-bash-4.2$ OMP_NUM_THREADS=256 ./KokkosSparse_spgemm.exe openmp 256 amtx  audikw_1.bin  algorithm kkmem
+bash-4.2$ OMP_NUM_THREADS=256 ./KokkosSparse_spgemm.exe --openmp 256 --amtx  audikw_1.bin  --algorithm kkmem
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 256 x 1 ]
 Using A matrix for B as well
@@ -152,7 +152,7 @@ mm_time:1.42362 symbolic_time:0.252966 numeric_time:1.17066
 ##### Running KKDENSE. Best Runtime: ~1.09 seconds
 
 ```
-bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe openmp 64 amtx  audikw_1.bin  algorithm kkdense 
+bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe --openmp 64 --amtx  audikw_1.bin  --algorithm kkdense 
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 64 x 1 ]
 Using A matrix for B as well
@@ -163,7 +163,7 @@ mm_time:1.70231 symbolic_time:0.317844 numeric_time:1.38446
 mm_time:1.70372 symbolic_time:0.318226 numeric_time:1.3855
 mm_time:1.70266 symbolic_time:0.318109 numeric_time:1.38455
 
-bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe openmp 128 amtx  audikw_1.bin  algorithm kkdense 
+bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe --openmp 128 --amtx  audikw_1.bin  --algorithm kkdense 
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 128 x 1 ]
 Using A matrix for B as well
@@ -174,7 +174,7 @@ mm_time:1.15433 symbolic_time:0.209749 numeric_time:0.944576
 mm_time:1.15591 symbolic_time:0.209757 numeric_time:0.946151
 mm_time:1.15422 symbolic_time:0.209543 numeric_time:0.944674
 
-bash-4.2$ OMP_NUM_THREADS=256 ./KokkosSparse_spgemm.exe openmp 256 amtx  audikw_1.bin  algorithm kkdense 
+bash-4.2$ OMP_NUM_THREADS=256 ./KokkosSparse_spgemm.exe --openmp 256 --amtx  audikw_1.bin  --algorithm kkdense 
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 256 x 1 ]
 Using A matrix for B as well
@@ -187,10 +187,10 @@ mm_time:1.09678 symbolic_time:0.208386 numeric_time:0.888396
 ```
 
 ##### Running MKL-INSPECTOR:  Best Runtime: ~1.50 seconds
-To fit to the use of SpGEMM in Trilinos, mkl-inspector is called twice for both in symbolic and numeric phases and there are some post-processing. To benchmark its runtime, we exclude all these post-processing by providing the "verbose mklkeepout 0" to executable. The timings that we take into account is "Actual DOUBLE MKL SPMM Time Without Free", rather then previous mm_time, symbolic_time and numeric time. Note that first call is much more expensive than the rest, which we exclude. 
+To fit to the use of SpGEMM in Trilinos, mkl-inspector is called twice for both in symbolic and numeric phases and there are some post-processing. To benchmark its runtime, we exclude all these post-processing by providing the "--verbose --mklkeepout 0" to executable. The timings that we take into account is "Actual DOUBLE MKL SPMM Time Without Free", rather then previous mm_time, symbolic_time and numeric time. Note that first call is much more expensive than the rest, which we exclude. 
 
 ```
-bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe openmp 64 amtx  audikw_1.bin  algorithm mkl mklkeepout 0 verbose
+bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe --openmp 64 --amtx  audikw_1.bin  --algorithm mkl --mklkeepout 0 --verbose
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 64 x 1 ]
 Using A matrix for B as well
@@ -232,7 +232,7 @@ Actual DOUBLE MKL SPMM Time Without Free:2.72312
 Actual DOUBLE MKL SPMM Time:2.72357
 mm_time:5.71585 symbolic_time:2.94496 numeric_time:2.77089
 
-bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe openmp 128 amtx  audikw_1.bin  algorithm mkl mklkeepout 0 verbose
+bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe --openmp 128 --amtx  audikw_1.bin  --algorithm mkl --mklkeepout 0 --verbose
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 128 x 1 ]
 Using A matrix for B as well
@@ -274,7 +274,7 @@ Actual DOUBLE MKL SPMM Time Without Free:1.67717
 Actual DOUBLE MKL SPMM Time:1.67759
 mm_time:3.68133 symbolic_time:1.94262 numeric_time:1.73872
 
-bash-4.2$ OMP_NUM_THREADS=256 ./KokkosSparse_spgemm.exe openmp 256 amtx  audikw_1.bin  algorithm mkl mklkeepout 0 verbose
+bash-4.2$ OMP_NUM_THREADS=256 ./KokkosSparse_spgemm.exe --openmp 256 --amtx  audikw_1.bin  --algorithm mkl --mklkeepout 0 --verbose
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 256 x 1 ]
 Using A matrix for B as well
@@ -322,7 +322,7 @@ The symbolic time is printed at "Actual MKL2 Symbolic Time" and numeric time is 
 
 
 ```
-bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe openmp 64 amtx  audikw_1.bin  algorithm mkl2 verbose mklsort 7
+bash-4.2$ OMP_NUM_THREADS=64 ./KokkosSparse_spgemm.exe --openmp 64 --amtx  audikw_1.bin  --algorithm mkl2 --verbose --mklsort 7
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 64 x 1 ]
 Using A matrix for B as well
@@ -352,7 +352,7 @@ C SIZE:662878935
 Sort:7 Actual MKL2 Numeric Time:2.61674
 mm_time:4.179 symbolic_time:1.48681 numeric_time:2.69219
 
-bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe openmp 128 amtx  audikw_1.bin  algorithm mkl2 verbose mklsort 7
+bash-4.2$ OMP_NUM_THREADS=128 ./KokkosSparse_spgemm.exe --openmp 128 --amtx  audikw_1.bin  --algorithm mkl2 --verbose --mklsort 7
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 128 x 1 ]
 Using A matrix for B as well
@@ -382,7 +382,7 @@ C SIZE:662878935
 Sort:7 Actual MKL2 Numeric Time:2.5079
 mm_time:3.97231 symbolic_time:1.41345 numeric_time:2.55886
 
-bash-4.2$ OMP_NUM_THREADS=256 ./KokkosSparse_spgemm.exe openmp 256 amtx  audikw_1.bin  algorithm mkl2 verbose mklsort 7
+bash-4.2$ OMP_NUM_THREADS=256 ./KokkosSparse_spgemm.exe --openmp 256 --amtx  audikw_1.bin  --algorithm mkl2 --verbose --mklsort 7
 B is not provided. Multiplying AxA.
 Kokkos::OpenMP thread_pool_topology[ 1 x 256 x 1 ]
 Using A matrix for B as well
