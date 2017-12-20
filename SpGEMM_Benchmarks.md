@@ -20,12 +20,13 @@ Same procedure can be followed to run on flat-ddr. Only changes required are:
 
 *  [KNL DDR RAW TABLE](figures/spgemm_benchmark/knl-ddr-table.xlsx): gives a table including the runtimes of the 6 methods on 83 multiplications. For each matrix, table gives the best runtime of the method among different number of threads. Last 6 column gives the number of threads that the method achieved the best performance. For example, all methods achieve the best runtime for audikw_1 with 128 threads except MKL8 on DDR. 
 
-*  ![KNL DDR Performance Profile](figures/spgemm_benchmark/knl_ddr.pdf): gives the performance profiles of the algorithms for KNL's with flat ddr. For a given x, the y value indicates the number of problem cases, for which a method is less than x times slower than the best result achieved with any method for each individual problem. The max value of y at x=1 is the number of problem cases for which a method achieved the best performance. The x value for which y=83 is the largest slowdown a method showed over any problem, compared with the best observed performance for that problem over all methods. 
+*  [KNL DDR Performance Profile](figures/spgemm_benchmark/knl_ddr.pdf): gives the performance profiles of the algorithms for KNL's with flat ddr. For a given x, the y value indicates the number of problem cases, for which a method is less than x times slower than the best result achieved with any method for each individual problem. The max value of y at x=1 is the number of problem cases for which a method achieved the best performance. The x value for which y=83 is the largest slowdown a method showed over any problem, compared with the best observed performance for that problem over all methods. 
+  ![KNL DDR Performance Profile](figures/spgemm_benchmark/knl_ddr.png)
 
 ### Experiments on Cache mode
 *  [KNL CACHE MODE - RAW TABLE](figures/spgemm_benchmark/knl-cache-table.xlsx): gives the same table as above for cache-mode.
 *  [KNL CACHE MODE - Performance Profile](figures/spgemm_benchmark/knl_cache.pdf): gives the performance profiles of the algorithms for KNL's with cache mode.
-
+  ![KNL CACHE MODE - Performance Profile](figures/spgemm_benchmark/knl_cache.png)
 
 # Power8 Benchmark
 This benchmark includes comparison of 
@@ -44,7 +45,7 @@ All runtimes correspond to the runtime of "NoReuse" case where both symbolic and
 *  [Power8 RAW TABLE](figures/spgemm_benchmark/power8-table.xlsx): gives a table including the runtimes of the 6 methods on 83 multiplications for Power8.
 
 *  [Power8 Performance Profile](figures/spgemm_benchmark/power8.pdf): gives the performance profiles of the algorithms for Power8.
-
+  ![Power8 Performance Profile](figures/spgemm_benchmark/power8.png)
 
 # P100 Benchmark
 This benchmark includes comparison of 
@@ -66,7 +67,7 @@ All runtimes correspond to the runtime of "NoReuse" case where both symbolic and
 *  [P100 RAW TABLE](figures/spgemm_benchmark/P100-table.xlsx): gives a table including the runtimes of the 6 methods on 81 multiplications. 
 
 *  [P100 Performance Profile](figures/spgemm_benchmark/p100.pdf): gives the performance profiles of the algorithms for P100 GPUs.
-
+  ![P100 Performance Profile](figures/spgemm_benchmark/P100.png)
 *  [KKSPGEMM Speedup w.r.t. Nsparse](figures/spgemm_benchmark/quantile.pdf): gives the speedup of KKSPGEMM w.r.t. Nsparse. Each bar show the geometric mean of the 10 multiplication that is sorted based on FLOPs.
 
 
