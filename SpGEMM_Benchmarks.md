@@ -69,6 +69,6 @@ All runtimes correspond to the runtime of "NoReuse" case where both symbolic and
 *  [P100 Performance Profile](figures/spgemm_benchmark/p100.pdf): gives the performance profiles of the algorithms for P100 GPUs.
   ![P100 Performance Profile](figures/spgemm_benchmark/p100.png)
 *  [KKSPGEMM Speedup w.r.t. Nsparse](figures/spgemm_benchmark/quantile.pdf): gives the speedup of KKSPGEMM w.r.t. Nsparse. Each bar show the geometric mean of the 10 multiplication that is sorted based on FLOPs.
-
+  ![KKSPGEMM Speedup w.r.t. Nsparse](figures/spgemm_benchmark/quantile.png)
 
 
