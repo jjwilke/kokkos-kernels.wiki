@@ -28,6 +28,18 @@ Same procedure can be followed to run on flat-ddr. Only changes required are:
 *  [KNL CACHE MODE - Performance Profile](figures/spgemm_benchmark/knl_cache.pdf): gives the performance profiles of the algorithms for KNL's with cache mode.
   ![KNL CACHE MODE - Performance Profile](figures/spgemm_benchmark/knl_cache.png)
 
+### Experiments using processor masking
+Above experiments are run using the below environment variable.
+
+```
+export OMP_PROC_BIND=spread 
+```
+Most methods achieve their best performance using this configuration in most of the datasets. However, this configuration uses 256 threads on 68 cores of KNL (or 128 threads on 68 cores) with either 3 or 4 threads running each core when used without a processor masking. Below we run another benchmark using MPI masking by adding ```mpirun -np 1 -map-by socket:PE=64``` before the executable. This limits only the use of 64 cores. We observe similar results as above.
+*  [KNL DDR MODE - Performance Profile]
+  ![KNL DDR Performance Profile](figures/spgemm_benchmark/knl_ddr.png)
+*  [KNL CACHE MODE - Performance Profile]
+  ![KNL CACHE MODE - Performance Profile](figures/spgemm_benchmark/knl_cache.png)
+
 # Power8 Benchmark
 This benchmark includes comparison of 
 * KokkosKernels methods
