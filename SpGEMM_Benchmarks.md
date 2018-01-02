@@ -35,9 +35,9 @@ Above experiments are run using the below environment variable.
 export OMP_PROC_BIND=spread 
 ```
 Most methods achieve their best performance using this configuration in most of the datasets. However, this configuration uses 256 threads on 68 cores of KNL (or 128 threads on 68 cores) with either 3 or 4 threads running each core when used without a processor masking. Below we run another benchmark using MPI masking by adding ```mpirun -np 1 -map-by socket:PE=64``` before the executable. This limits only the use of 64 cores. We observe similar results as above.
-*  [KNL DDR MODE - Performance Profile]
+*  KNL DDR MODE - Performance Profile with MPI Processor Masking
   ![KNL DDR Performance Profile](figures/spgemm_benchmark/masked_ddr_knl.png)
-*  [KNL CACHE MODE - Performance Profile]
+*  KNL CACHE MODE - Performance Profile with MPI Processor Masking
   ![KNL CACHE MODE - Performance Profile](figures/spgemm_benchmark/masked_cache_knl.png)
 
 # Power8 Benchmark
