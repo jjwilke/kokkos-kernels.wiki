@@ -26,7 +26,7 @@ void abs (const OutputVector& R, const InputVector& X);
 
 ## Example
 
-```
+```c++
 #include<Kokkos_Core.hpp>
 #include<KokkosBlas1_abs.hpp>
 
