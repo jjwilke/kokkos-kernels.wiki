@@ -1,4 +1,4 @@
-# BLAS 1
+# BLAS 1 Kernels
 
 Functions in this category are the equivalent of standard BLAS-1 type functions. In addition to taking `Kokkos::View` instead of raw pointers, these functions are also able to operate on multi-vectors, that is 2D-objects, where the second dimension is treated as a vector id, and the 1D BLAS operations are applied to each vector respectively. 
 
