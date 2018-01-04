@@ -12,7 +12,7 @@ git clone git@github.com:kokkos/kokkos.git
 
 ```
 cd $HOME/kokkoskernels_spgemm_benchmark
-git clone git@github.com:mndevec/kokkos-kernels.git 
+git clone git@github.com:kokkos/kokkos-kernels.git
 ```
 
 Currently KokkosKernels-spgemm updates are not on the master branch yet (12/20/2017). 
@@ -20,7 +20,7 @@ Checkout the develop branch.
 
 ```
 cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels
-git checkout spgemm_hash_promotion
+git checkout develop
 ```
 
 ### 3. Update the compileKokkosKernels.sh located at example/buildlib.
