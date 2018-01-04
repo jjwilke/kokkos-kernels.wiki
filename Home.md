@@ -1,1 +1,47 @@
-Welcome to the kokkos-kernels wiki!
+# KokkosKernels: Portable Math Kernels for HPC
+
+KokkosKernels provides math kernels for dense and sparse linear algebra as well 
+as graph computations. It has multiple aims:
+* Provide a portable Kokkos bases interface to BLAS, Sparse and Graph kernels 
+  for all major HPC platforms.
+* Provide generic implementations of Kernels working with various scalar types 
+  and data layouts, going beyond standard types supported by vendor libraries. 
+* Provide access to major vendor optimized math libraries.
+* Provide improved performance for kernels where vendor libraries were historically 
+  lacking. 
+
+This Wiki documents the available functionality, how to integrate KokkosKernels into 
+your project, and some performance results on some of the major HPC platforms.
+
+```
+Note: The Wiki is a work in progress. 
+      Some of the content is not yet available (red links).
+```
+
+## **[[The API Reference|APIReference]]**
+
+This is the place to go for a fast lookup of syntax. Developers who are familiar
+with common math libraries such as BLAS, MKL or CuBLAS / CuSparse will find all
+they need to start using KokkosKernels
+
+# [The Kokkos Eco-System](https://github.com/kokkos)
+
+The KokkosKernels libraryis not the only resource available. In addition to the 
+Kokkos Programming model there are a number of auxiliary projects which could be
+useful to developers.
+
+## [Kokkos-Tools](https://github.com/kokkos/kokkos-tools)
+
+Kokkos Tools provide profiling and debugging capabilities which access built-in 
+instrumentation of Kokkos. They make it significantly easier to understand what is 
+going on in a large Kokkos application and thus help you to find errors and performance
+issues. 
+
+## [Kokkos-Tutorials](https://github.com/kokkos/kokkos-tutorials)
+
+This project has extensive Tutorials for Kokkos including hands-on exercises.
+New Kokkos developers, even with little to no previous parallel programming experience
+will be taken through the basics of using Kokkos to parallelize applications.
+There is also a tutorial available for learning the basics of profiling. 
+
+ 
