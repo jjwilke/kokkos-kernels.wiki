@@ -1,11 +1,16 @@
 # **[[Home|Home]]:**
-## **[[BLAS|BLAS]]**
-* ### **[[BLAS-1|BLAS#blas-1-kernels]]**
-* ### **[[BLAS-2|BLAS#blas-2-kernels]]**
-* ### **[[BLAS-3|BLAS#blas-3-kernels]]**
-* ### **[[Blocked BLAS|BLAS#BlockedBLAS]]**
-## **[[SPARSE|SPARSE]]**
-## **[[GRAPH|GRAPH]]**
+# **[[Using KokkosKernels|UsingKokkosKernels]]**
+* ## **[[Compiling|Compilation]]**
+* ## **[[Installing|Installation]]**
+* ## **[[Integration|Integration]]**
+# Functions
+* ## **[[BLAS|BLAS]]**
+  * ### **[[BLAS-1|BLAS#blas-1-kernels]]**
+  * ### **[[BLAS-2|BLAS#blas-2-kernels]]**
+  * ### **[[BLAS-3|BLAS#blas-3-kernels]]**
+  * ### **[[Blocked BLAS|BLAS#BlockedBLAS]]**
+* ## **[[SPARSE|SPARSE]]**
+* ## **[[GRAPH|GRAPH]]**
 
 # **[[Benchmarks|Benchmarks]]**
 * ## **[[BLAS|Benchmarks::BLAS]]**
