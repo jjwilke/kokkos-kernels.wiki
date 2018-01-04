@@ -1,14 +1,9 @@
 # **[[Home|Home]]:**
 ## **[[BLAS|BLAS]]**
-* ### **[[BLAS-1|BLAS-1]]**
-  * **[[abs|BLAS-1::abs]]**
-  * **[[axpby|BLAS-1::axpby]]**
-  * **[[dot|BLAS-1::dot]]**
-* ### **[[BLAS-2|BLAS-2]]**
-  * **[[gemv|BLAS-2::gemv]]**
-* ### **[[BLAS-3|BLAS-3]]**
-  * **[[gemm|BLAS-3::gemm]]**
-* ### **[[Blocked BLAS|BlockedBLAS]]**
+* ### **[[BLAS-1|BLAS#BLAS1]]**
+* ### **[[BLAS-2|BLAS#BLAS2]]**
+* ### **[[BLAS-3|BLAS#BLAS3]]**
+* ### **[[Blocked BLAS|BLAS#BlockedBLAS]]**
 ## **[[SPARSE|SPARSE]]**
 ## **[[GRAPH|GRAPH]]**
 
