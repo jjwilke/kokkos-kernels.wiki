@@ -10,6 +10,9 @@ as graph computations. It has multiple aims:
 * Provide improved performance for kernels where vendor libraries were historically 
   lacking. 
 
+KokkosKernels is also part of **[[Trilinos|https://github.com/trilinos/trilinos]]**, which comes
+with the latest release (current master branch of KokkosKernels).
+
 This Wiki documents the available functionality, how to integrate KokkosKernels into 
 your project, and some performance results on some of the major HPC platforms.
 
@@ -17,12 +20,21 @@ your project, and some performance results on some of the major HPC platforms.
 Note: The Wiki is a work in progress. 
       Some of the content is not yet available (red links).
 ```
+## **[[Using KokkosKernels|UsingKokkosKernels]]**
+
+This section explains how to compile and install KokkosKernels, and possible
+ways of integrating it into your project. 
 
 ## **[[The API Reference|APIReference]]**
 
 This is the place to go for a fast lookup of syntax. Developers who are familiar
 with common math libraries such as BLAS, MKL or CuBLAS / CuSparse will find all
 they need to start using KokkosKernels
+
+## **[[Benchmarks|Benchmarks]]**
+
+Find benchmarks of a range of capabilities from KokkosKernels, including comparison
+to canonical math libraries on various hardware platforms. 
 
 # [The Kokkos Eco-System](https://github.com/kokkos)
 
