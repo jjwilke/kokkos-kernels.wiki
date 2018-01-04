@@ -25,7 +25,7 @@ Note: The Wiki is a work in progress.
 This section explains how to compile and install KokkosKernels, and possible
 ways of integrating it into your project. 
 
-## **[[The API Reference|APIReference]]**
+## **[[API Reference|APIReference]]**
 
 This is the place to go for a fast lookup of syntax. Developers who are familiar
 with common math libraries such as BLAS, MKL or CuBLAS / CuSparse will find all
