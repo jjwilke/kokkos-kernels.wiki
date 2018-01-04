@@ -47,7 +47,7 @@ int main(int argc, char* argv[]) {
    double alpha = 1.5;
    double beta = 1.3;
 
-   KokkosBlas::axpby(alpha,x,y);
+   KokkosBlas::axpby(alpha,x,beta,y);
 
    double sum = 0.0;
    Kokkos::parallel_reduce("CheckValue", N, KOKKOS_LAMBDA (const int& i, double& lsum) {
