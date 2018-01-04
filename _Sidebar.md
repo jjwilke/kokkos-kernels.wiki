@@ -1,8 +1,8 @@
 # **[[Home|Home]]:**
 ## **[[BLAS|BLAS]]**
-* ### **[[BLAS-1|BLAS#BLAS1]]**
-* ### **[[BLAS-2|BLAS#BLAS2]]**
-* ### **[[BLAS-3|BLAS#BLAS3]]**
+* ### **[[BLAS-1|BLAS#blas-1]]**
+* ### **[[BLAS-2|BLAS#blas-2]]**
+* ### **[[BLAS-3|BLAS#blas-3]]**
 * ### **[[Blocked BLAS|BLAS#BlockedBLAS]]**
 ## **[[SPARSE|SPARSE]]**
 ## **[[GRAPH|GRAPH]]**
