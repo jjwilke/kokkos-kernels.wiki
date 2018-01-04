@@ -3,7 +3,7 @@
 * ## **[[Compiling|Compilation]]**
 * ## **[[Installing|Installation]]**
 * ## **[[Integration|Integration]]**
-# API Reference
+# **[[API Reference|APIReference]]**
 * ## **[[BLAS|BLAS]]**
   * ### **[[BLAS-1|BLAS#blas-1-kernels]]**
   * ### **[[BLAS-2|BLAS#blas-2-kernels]]**
