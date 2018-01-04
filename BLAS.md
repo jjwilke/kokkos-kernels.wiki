@@ -20,7 +20,7 @@ Functions in this category are the equivalent of standard BLAS-1 type functions.
 * [[sum|BLAS-1::sum]] Sum of all elements in a vector.
 * [[update|BLAS-1::update]] Vector addition `z = gamma * z + alpha * x + beta * y`
 
-# BLAS 2
+# BLAS 2 Kernels
 
 Functions in this category are the equivalent of standard BLAS-2 type functions.
 
@@ -28,7 +28,7 @@ Functions in this category are the equivalent of standard BLAS-2 type functions.
 * [[gemv|BLAS-2::gemv]] Matrix Vector Multiplication `y = beta * y + alpha * A * x`
 
 
-# BLAS 3
+# BLAS 3 Kernels
 
 Functions in this category are the equivalent of standard BLAS-3 type functions.
 
