@@ -12,8 +12,10 @@ Functions in this category are the equivalent of standard BLAS-1 type functions.
 * [[nrm1|BLAS-1::nrm1]] 1-Norm of a vector. `nrm1 = SUM_i( |x[i]| )`
 * [[nrm2|BLAS-1::nrm2]] 2-Norm of a vector. `nrm2 = SQRT(SUM_i( |x[i]| * |x[i]| ))`
 * [[nrm2_squared|BLAS-1::nrm2_squared]] Square of a 2-Norm of a vector. `nrm2 = SUM_i( |x[i]| * |x[i]| )`
-* [[nrm2w|BLAS-1::nrm2w]] Weighted 2-Norm of a vector. `nrm2 = SQRT(SUM_i( |x[i]| / |w[i]| * |x[i]| / |w[i]| ))`
-* [[nrm2w_squared|BLAS-1::nrm2w_squared]] Square of a weighted 2-Norm of a vector. `nrm2 = SUM_i( |x[i]| / |w[i]| * |x[i]| / |w[i]| )`
+* [[nrm2w|BLAS-1::nrm2w]] Weighted 2-Norm of a vector. 
+  `nrm2 = SQRT(SUM_i( |x[i]| / |w[i]| * |x[i]| / |w[i]| ))`
+* [[nrm2w_squared|BLAS-1::nrm2w_squared]] Square of a weighted 2-Norm of a vector. 
+  `nrm2 = SUM_i( |x[i]| / |w[i]| * |x[i]| / |w[i]| )`
 * [[nrm_inf|BLAS-1::nrm_inf]] Inf-Norm of a vector. `nrm_inf = MAX_i( |x[i]| )`
 * [[reciprocal|BLAS-1::reciprocal]] Element wise reciprocal of a vector. `y[i] = 1/x[i]`
 * [[scal|BLAS-1::scal]] Element wise multiplication of a vector with a scalar. `y[i] = alpha * x[i]`
