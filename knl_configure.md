@@ -50,7 +50,7 @@ KOKKOSKERNELS_TPLS=mkl #if you want to be able to run mkl functionalities as wel
 Set the compiler. If you use mkl, export the mkl path. 
 ```
 module load intel/compilers/18.0.128
-export MKL_PATH=/home/projects/x86-64-knl/intel/beta/pstudio/2018-B1/compilers_and_libraries_2018.0.061/linux/mkl/
+export MKL_PATH=/home/projects/x86-64-knl/intel/...../linux/mkl/
 ```
 
 ### 4. Compile KokkosKernels.
