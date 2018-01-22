@@ -1,4 +1,4 @@
-# KokkosBlas::nrm1()
+# KokkosBlas::nrm_inf()
 
 Header File: `KokkosBlas1_nrm_inf.hpp`
 
