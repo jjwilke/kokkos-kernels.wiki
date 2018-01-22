@@ -7,7 +7,7 @@ Usage: `result = KokkosBlas::dot(x,y);`
 
 Multiplies each value of `x(i)` [`x(i,j)`] with `y(i)` or [`y(i,j)`] and computes the total. 
 
-## Interface A
+## Interface Single Vector only
 
 ```c++
 template<class VectorX, class VectorY>
@@ -24,7 +24,7 @@ dot (const VectorX& X, const VectorY& Y);
   * `Y.rank == 1` or `X.rank == 1`
   * `Y.extent(0) == X.extent(0)`
 
-## Interface B
+## Interface Single and MultiVector
 
 ```c++
 template<class ReturnVector, class VectorX, class VectorY>
@@ -63,7 +63,7 @@ int main(int argc, char* argv[]) {
 
    double x_y = KokkosBlas::dot(x,y);
 
-   printf("Sum: %lf Expected: %lf Diff: %e\n",sum,1.0*N*(3.0 * 2.0),sum-1.0*N);
+   printf("X_dot_Y: %lf Expected: %lf Diff: %e\n",x_y,1.0*N*(3.0 * 2.0),x_y-1.0*N(3.0 * 2.0));
 
    Kokkos::finalize();
 }
