@@ -1,4 +1,4 @@
-# KokkosBlas::abs()
+# KokkosBlas::axpy()
 
 Header File: `KokkosBlas1_axpby.hpp`
 
