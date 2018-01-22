@@ -1,4 +1,4 @@
-# KokkosBlas::nrm2()
+# KokkosBlas::nrm2_squared()
 
 Header File: `KokkosBlas1_nrm2_squared.hpp`
 
@@ -53,7 +53,7 @@ int main(int argc, char* argv[]) {
    Kokkos::View<double*> x("X",N);
    Kokkos::deep_copy(x,3.0);
 
-   double x_nrm = KokkosBlas::nrm2(x);
+   double x_nrm = KokkosBlas::nrm2_squared(x);
 
    printf("X_nrm: %lf Expected: %lf Diff: %e\n",x_nrm,1.0*(N*3.0*3.0),x_nrm-1.0*(N*3.0*3.0));
 
