@@ -39,7 +39,7 @@ KOKKOSKERNELS_OFFSETS=int #offset types to instantiate
 KOKKOSKERNELS_PATH=${HOME}/kokkoskernels_spgemm_benchmark/kokkos-kernels #path to kokkos-kernels top directory.
 KOKKOSKERNELS_OPTIONS=eti-only #options for kokkoskernels  
 CXXFLAGS="-Wall -pedantic -Werror -O3 -g -Wshadow -Wsign-compare -Wignored-qualifiers -Wempty-body -Wclobbered -Wuninitialized"
-CXX=g++
+CXX=${KOKKOS_PATH}/bin/nvcc_wrapper #FIX: 02/27/18 from CXX=g++
 KOKKOS_DEVICES=OpenMP,Cuda  #we need both cuda and openmp/serial execution space.
 KOKKOS_ARCHS=Pascal60,Power8
 KOKKOSKERNELS_TPLS="cusparse" ###to enable cusparse 
