@@ -1,4 +1,4 @@
-# Kokkoskernels Overview
+## Kokkoskernels Overview
 
 Kokkos C++ Performance Portability Programming EcoSystem: Math Kernels -
 Provides BLAS, Sparse BLAS and Graph Kernels 
@@ -66,7 +66,7 @@ for certain template parameter combinations.  It also improves
 performance, since compilers have an easier time optimizing code in
 shorter .cpp files.
 
-# Building Kokkoskernels
+## Building Kokkoskernels
 
 
   1. Modify example/buildlib/compileKokkosKernelsSimple.sh or
@@ -87,7 +87,7 @@ shorter .cpp files.
   2. Run "make build-test" to compile the tests.
 
 
-# Using Kokkoskernels Test Drivers 
+## Using Kokkoskernels Test Drivers 
 
 
 In perf_test there are test drivers.
