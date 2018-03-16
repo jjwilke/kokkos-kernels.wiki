@@ -15,13 +15,16 @@ cd $HOME/kokkoskernels_spgemm_benchmark
 git clone git@github.com:kokkos/kokkos-kernels.git 
 ```
 
-Currently KokkosKernels-spgemm updates are not on the master branch yet (12/20/2017). 
-Checkout the develop branch.
+Update: As of 03/07/2018, these functionalities are in the master branch. No need to 
+check out the develop branch. 
+
+~Currently KokkosKernels-spgemm updates are not on the master branch yet (12/20/2017). Checkout the develop branch.~
 
 ```
 cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels
-git checkout develop
+git checkout master #git checkout develop #outdated as of 03/07/2018.
 ```
+
 
 ### 3. Update the compileKokkosKernels.sh located at example/buildlib.
 ```
