@@ -319,8 +319,8 @@ Actual DOUBLE MKL SPMM Time:1.51806
 mm_time:3.40202 symbolic_time:1.81891 numeric_time:1.58311
 ```
 ##### Running 2 Phase MKL with sort option 7 (No sorting). Best Time: 3.89 seconds.
-There are some pre-and post processing because of the methods working on 1-base. 
-The symbolic time is printed at "Actual MKL2 Symbolic Time" and numeric time is printed "Actual MKL2 Numeric Time", which are the times surrounding mkl spgemm calls.
+There are some pre-and post processing because of the methods working on 1-base (Fortran Style). 
+The symbolic time is printed at "Actual MKL2 Symbolic Time" and numeric time is printed "Actual MKL2 Numeric Time", which are the times surrounding mkl spgemm calls excluding the pre/post processing.
 
 
 ```
