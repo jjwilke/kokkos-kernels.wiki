@@ -1,3 +1,7 @@
+Notes: Below are the result for KokkosKernels with minimum version 2.60. Kokkos 2.50 is used for below experiments.
+April 24, 2018: Kokkos::deep_copy has a minor bug in Kokkos 2.60. Use Kokkos 2.50 until the next Kokkos release.
+
+
 # KNL Benchmark
 This benchmark includes comparison of 
 * KokkosKernels methods
