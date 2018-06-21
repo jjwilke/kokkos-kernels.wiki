@@ -6,6 +6,7 @@
 * ### **[[Blocked BLAS|BLAS#BlockedBLAS]]**
 ## **[[SPARSE|SPARSE]]**
 ## **[[GRAPH|GRAPH]]**
+* ## **[[Graph Coloring]]**
 
 # **[[Benchmarks|Benchmarks]]**
 * ## **[[BLAS|Benchmarks::BLAS]]**
