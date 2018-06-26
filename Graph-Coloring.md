@@ -19,7 +19,9 @@ Requires: `row_map` and `entries` are a compressed sprase row matrix data struct
 
 Creates a coloring returned by `handle->get_graph_coloring_handle()->get_vertex_colors();`
 
+
 ###Coloring Algorithms:
+
 
 - COLORING_DEFAULT
 - COLORING_SERIAL
@@ -28,7 +30,9 @@ Creates a coloring returned by `handle->get_graph_coloring_handle()->get_vertex_
 - COLORING_VBCS
 - COLORING_EB
 
+
 ###EXAMPLE
+
 <https://github.com/kokkos/kokkos-kernels/blob/master/unit_test/graph/Test_Graph_graph_color.hpp>
 
 ## Distance-2 Graph Coloring
