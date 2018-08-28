@@ -38,7 +38,7 @@ Functions in this category are the equivalent of standard BLAS-3 type functions.
 
 # TPL Support for BLAS functions using cuBLAS
 
-The current supported KokkosKernels functions are:
+KokkosKernels allows calling cuBLAS functions through KokkosKernels interfaces. The current supported functions are:
 * [[axpy|BLAS-1::axpy]] Vector addition `y = y + alpha * x`
 * [[axpby|BLAS-1::axpby]] Vector addition `y = beta * y + alpha * x`
   * Equivalent cuBLAS functions: `cublasSaxpy`,`cublasDaxpy`, `cublasCaxpy`, `cublasZaxpy`
@@ -58,7 +58,3 @@ The current supported KokkosKernels functions are:
   * Equivalent cuBLAS functions: `cublasSgemm`, `cublasDgemm`, `cublasCgemm`, `cublasZgemm`
 
 Usage: Enable the use of TPL cuBLAS by adding `KOKKOSKERNELS_ENABLE_TPLS=cublas` in the Makefile.
-
-
-
-
