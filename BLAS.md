@@ -38,9 +38,15 @@ Functions in this category are the equivalent of standard BLAS-3 type functions.
 
 # TPL Support for BLAS functions using cuBLAS
 
-Functions in this category are the equivalent of standard BLAS-3 type functions.
-
-## Functions: 
+The supported functions are:
+* [[axpy|BLAS-1::axpy]] Vector addition `y = y + alpha * x`
+* [[axpby|BLAS-1::axpby]] Vector addition `y = beta * y + alpha * x`
+* [[dot|BLAS-1::dot]] Inner product.
+* [[nrm1|BLAS-1::nrm1]] 1-Norm of a vector.
+* [[nrm2|BLAS-1::nrm2]] 2-Norm of a vector.
+* [[nrm_inf|BLAS-1::nrm_inf]] Inf-Norm of a vector.
+* [[scal|BLAS-1::scal]] Element wise multiplication of a vector with a scalar. `y = alpha * x`
+* [[gemv|BLAS-2::gemv]] Matrix Vector Multiplication `y = beta * y + alpha * A * x`
 * [[gemm|BLAS-3::gemm]] Matrix Matrix Multiplication `C = gamma * C + alpha * A * B`
 
 
