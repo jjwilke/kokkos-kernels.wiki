@@ -41,15 +41,21 @@ Functions in this category are the equivalent of standard BLAS-3 type functions.
 The current supported KokkosKernels functions are:
 * [[axpy|BLAS-1::axpy]] Vector addition `y = y + alpha * x`
 * [[axpby|BLAS-1::axpby]] Vector addition `y = beta * y + alpha * x`
+  * Equivalent cuBLAS functions: `cublasSaxpy`,`cublasDaxpy`, `cublasCaxpy`, `cublasZaxpy`
 * [[dot|BLAS-1::dot]] Inner product.
+  * Equivalent cuBLAS functions: `cublasSdot`, `cublasDdot`, `cublasCdotu`, `cublasZdotu`
 * [[nrm1|BLAS-1::nrm1]] 1-Norm of a vector.
+  * Equivalent cuBLAS functions: `cublasSasum`, `cublasDasum`, `cublasScasum`, `cublasDzasum`
 * [[nrm2|BLAS-1::nrm2]] 2-Norm of a vector.
   * Equivalent cuBLAS functions: `cublasSnrm2`, `cublasDnrm2`, `cublasScnrm2`, `cublasDznrm2`
 * [[nrm_inf|BLAS-1::nrm_inf]] Inf-Norm of a vector.
   * Equivalent cuBLAS functions: ` cublasIsamax`, `cublasIdamax`,`cublasIcamax`,`cublasIzamax`
 * [[scal|BLAS-1::scal]] Element wise multiplication of a vector with a scalar. `y = alpha * x`
+  * Equivalent cuBLAS functions: `cublasSscal`, `cublasDscal`, `cublasCscal`, `cublasZscal`
 * [[gemv|BLAS-2::gemv]] Matrix Vector Multiplication `y = beta * y + alpha * A * x`
+  * Equivalent cuBLAS functions: `cublasSgemv`, `cublasDgemv`, `cublasCgemv`, `cublasZgemv`
 * [[gemm|BLAS-3::gemm]] Matrix Matrix Multiplication `C = gamma * C + alpha * A * B`
+  * Equivalent cuBLAS functions: `cublasSgemm`, `cublasDgemm`, `cublasCgemm`, `cublasZgemm`
 
 Usage: Enable the use of TPL cuBLAS by adding `KOKKOSKERNELS_ENABLE_TPLS=cublas` in the Makefile.
 
