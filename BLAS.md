@@ -49,6 +49,7 @@ The supported KokkosKernels functions are:
 * [[scal|BLAS-1::scal]] Element wise multiplication of a vector with a scalar. `y = alpha * x`
 * [[gemv|BLAS-2::gemv]] Matrix Vector Multiplication `y = beta * y + alpha * A * x`
 * [[gemm|BLAS-3::gemm]] Matrix Matrix Multiplication `C = gamma * C + alpha * A * B`
+
 Usage: Enable the use of TPL cuBLAS by adding `KOKKOSKERNELS_ENABLE_TPLS=cublas` in the Makefile.
 
 
