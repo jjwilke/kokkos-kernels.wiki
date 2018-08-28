@@ -36,6 +36,12 @@ Functions in this category are the equivalent of standard BLAS-3 type functions.
 * [[gemm|BLAS-3::gemm]] Matrix Matrix Multiplication `C = gamma * C + alpha * A * B`
 
 
+# TPL Support for BLAS functions using cuBLAS
+
+Functions in this category are the equivalent of standard BLAS-3 type functions.
+
+## Functions: 
+* [[gemm|BLAS-3::gemm]] Matrix Matrix Multiplication `C = gamma * C + alpha * A * B`
 
 
 
