@@ -44,7 +44,7 @@ The supported KokkosKernels functions are:
 * [[dot|BLAS-1::dot]] Inner product.
 * [[nrm1|BLAS-1::nrm1]] 1-Norm of a vector.
 * [[nrm2|BLAS-1::nrm2]] 2-Norm of a vector.
-  Equivalent cuBLAS functions: cublasSnrm2, cublasDnrm2, cublasScnrm2, cublasDznrm2
+**  Equivalent cuBLAS functions: cublasSnrm2, cublasDnrm2, cublasScnrm2, cublasDznrm2
 * [[nrm_inf|BLAS-1::nrm_inf]] Inf-Norm of a vector.
 * [[scal|BLAS-1::scal]] Element wise multiplication of a vector with a scalar. `y = alpha * x`
 * [[gemv|BLAS-2::gemv]] Matrix Vector Multiplication `y = beta * y + alpha * A * x`
