@@ -4,7 +4,7 @@
 * ### **[[BLAS-2|BLAS#blas-2-kernels]]**
 * ### **[[BLAS-3|BLAS#blas-3-kernels]]**
 * ### **[[Blocked BLAS|BLAS#BlockedBLAS]]**
-* ### **[[TPL cuBLAS|BLAS#TPLcuBLAS]]**
+* ### **[[cuBLAS Support|BLAS#TPLcuBLAS]]**
 ## **[[SPARSE|SPARSE]]**
 ## **[[GRAPH|GRAPH]]**
 * ## **[[Graph Coloring]]**
