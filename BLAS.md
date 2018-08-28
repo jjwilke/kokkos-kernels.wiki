@@ -38,7 +38,7 @@ Functions in this category are the equivalent of standard BLAS-3 type functions.
 
 # TPL Support for BLAS functions using cuBLAS
 
-The supported KokkosKernels functions are:
+The current supported KokkosKernels functions are:
 * [[axpy|BLAS-1::axpy]] Vector addition `y = y + alpha * x`
 * [[axpby|BLAS-1::axpby]] Vector addition `y = beta * y + alpha * x`
 * [[dot|BLAS-1::dot]] Inner product.
@@ -46,6 +46,7 @@ The supported KokkosKernels functions are:
 * [[nrm2|BLAS-1::nrm2]] 2-Norm of a vector.
   * Equivalent cuBLAS functions: `cublasSnrm2`, `cublasDnrm2`, `cublasScnrm2`, `cublasDznrm2`
 * [[nrm_inf|BLAS-1::nrm_inf]] Inf-Norm of a vector.
+  * Equivalent cuBLAS functions: ` cublasIsamax`, `cublasIdamax`,`cublasIcamax`,`cublasIzamax`
 * [[scal|BLAS-1::scal]] Element wise multiplication of a vector with a scalar. `y = alpha * x`
 * [[gemv|BLAS-2::gemv]] Matrix Vector Multiplication `y = beta * y + alpha * A * x`
 * [[gemm|BLAS-3::gemm]] Matrix Matrix Multiplication `C = gamma * C + alpha * A * B`
