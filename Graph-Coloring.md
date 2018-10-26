@@ -1,4 +1,4 @@
-The `graph_color_symbolic` funcion resides in the `KokkosGraph::Experimental` namespace. A kernel handle is used to set options such as execution space, memory space, team size, and which algorithm implementation is used.
+The `graph_color_symbolic` function resides in the `KokkosGraph::Experimental` namespace. A kernel handle is used to set options such as execution space, memory space, team size, and which algorithm implementation is used.
 
 
 Header File: `KokkosGraph_graph_color.hpp`
