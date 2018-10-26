@@ -10,7 +10,7 @@
 * ## **[[Graph Coloring]]**
 
 # **[[Build, Install, and Test]]**
-* ## ### Configuring and Building Kokkos Kernels
+* ### [[Configuring and Building Kokkos Kernels]]
 
 # **[[Benchmarks|Benchmarks]]**
 * ## **[[BLAS|Benchmarks::BLAS]]**
