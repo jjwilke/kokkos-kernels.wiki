@@ -1,6 +1,5 @@
 * Modify example/buildlib/compileKokkosKernelsSimple.sh or example/buildlib/compileKokkosKernels.sh for your environment and run it to generate the required makefiles. 
      * * KOKKOS_DEVICES can be as below. You can remove any backend that you don't need. If cuda backend is used, CXX compiler should point to ${KOKKOS_PATH}/bin/nvcc_wrapper. If you enable Cuda, a host space, either OpenMP or Serial should be enabled. KOKKOS_DEVICES=OpenMP,Serial,Cuda
-
      * * For the best performance give the architecture flag to proper architecture. e.g. KNLs: KOKKOS_ARCHS=KNL, KOKKOS_ARCHS=HSW. If you compile for P100 GPUs with Power8 Processor, give both architectures. KOKKOS_ARCHS=Pascal60,Power8.
      * * * For the available architecture flags, run below command.
        %: scripts/generate_makefile.bash --help     
