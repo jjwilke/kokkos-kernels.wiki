@@ -1,6 +1,4 @@
-# Batched BLAS and LAPACK
-
-## Motivation
+# Motivation
 
 The Kokkos batched interface provides multiple functor-level interfaces for dense linear algebra (DLA), which corresponds to Kokkos hierarchical paralllism. Unlike other batched BLAS and LAPACK interface<sup>[0](#kj0)</sup>., we do not provide a front-level (or subroutine) interface that launches a streaming parallel kernels. Instead, we provide a functor-level interface that can be used in a Kokkos parallel expressions e.g., parallel for, reduce and scan. The advantage of this approach is that a user can compose various batched dense linear algebra exploiting temporal locality via the functor-level interfaces. For example, consider a use case that small element matrices are created via ``dgemm`` and those matrix are triangular solved by ``lu`` and ``trsv``. A conventional approach using batched BLAS interface would be like the following pseudo code.
 ```
@@ -44,11 +42,11 @@ Kokkos::parallel_for(N, KOKKOS_LAMBDA(const int i) {
 ```
 In this example, a single parallel for is launched to compute a sequence of DLA operations i.e., ``gemm``, ``lu`` and ``trsv``. Then, one may ask, "What is different from putting BLAS and LAPACK functions inside a parallel loop ?". The main difference is that Kokkos batched APIs are very light weight generic implementation focusing on small matrix sizes (kernels are developed and tuned from the application context). Most vendor provided DLA libraries such as Intel MKL and NVIDIA CUBLAS perform well for large problem sizes. For tiny problem sizes like 3x3 or 5x5 matrix problems, it is not feasible to use vendor optimized DLA libraries as even error checking already puts a quite amount of overhead for such tiny problem sizes. Furthermore, CUBLAS (or GPU numeric libraries) cannot be nested inside of a parallel region, which is why CUBLAS provides separate batched APIs. Kokkos batched APIs provide generic header-only functor-level implementations that can be embedded in a parallel region. The APIs can be mapped to Kokkos hierarchical parallelism and also provide various implementations of algorithms with a template argument, which allows users to choose (or customize) the batched routines for the best from their application context.
 
-## Structure of Interface
+# Structure of Interface
 
 In this section, we describe the functor-level parallel interface and Kokkos view interface. The following subsections include short pseudo codes as an example and complete working examples are seperately documented in the example section.
 
-### Array of Matrices and Vectors (Multidimensional Arrays)
+## Array of Matrices and Vectors (Multidimensional Arrays)
 
 Kokkos provides a multidimensional array object, called a View. A Kokkos view has a template argument called array layout to determine the access pattern of the view. The following example shows how a 3d view is indexed according to a different array layout.
 ```
@@ -68,11 +66,11 @@ auto A = Kokkos::subview(A, i, Kokkos::ALL(), Kokkos::ALL());
 ```
 When ``Kokkos::LayoutRight`` is used, A follows a row major order where ``A.stride(0) = n`` and ``A.stride(1) = 1``. On the other hand, when ``Kokkos::LayoutLeft`` is used, the slice ``A`` is strided where ``A.stride(0) = p`` and ``A.stride(1) = p*m``. The standard BLAS and LAPACK interface requires either of the strides should be one and arbitrary strides needs to be repacked in order to interface BLAS and LAPACK libraries. As seen in this example, arbitrarily strided 2d view (matrix) can be created as a result of slicing a multidimensional array. Thus, Kokkos batched functor-level interface should allow arbitrary column and row strides<sup>[1](#kj1)</sup>.
 
-### Collection of Algorithms
+## Collection of Algorithms
 
 As we target for small matrices, there are different algorithms and different implementations that can be more benefitial for a specific problems. Embracing such a case, Kokkos batched functions take a tag parameter for an algorithm. For an example of tiny problem sizes, any overhead (including function call and error checking) degrade performance if third party library is interfaced. Then, it can use a hand-written version of the code<sup>[2](#kj2)</sup>. If the problem size is bigger than a cache size, using the standard BLAS and LAPACK within a parallel region would perform better than our inlined version. Provided algorithm tags are ``Unblocked`` (naive translation of math functions), ``Blocked`` (attempt to exploit register blocking), ``MKL`` (interface to the standard MKL functions) and ``CompactMKL`` (interface to compact MKL functions)<sup>[3](#kj3)</sup>.
 
-### Execution Policy and Hierarchically Parallel Interface
+## Execution Policy and Hierarchically Parallel Interface
 
 An execution policy descirbes how a parallel pattern should be executed. Kokkos provides two parallel execution policies i.e., ``Kokkos::RangePolicy`` and ``Kokkos::TeamPolicy``. A range policy executes a functor object in parallel for each work item within the range described by the policy. A single thread is mapped to processing a single work item. A team policy maps a group of threads (called team) to a single work item and all member threads in a team run concurrently. Team threads can access to team shared memory (scratchpad memory) and perform team collective operations such as barrier and reduce operations. The Kokkos team policy provides two nested parallel interface (a 2D thread grid) team and vector. Corresponding to various thread mapping cases, Kokkos batched APIs provide the following interfaces.
 
@@ -173,7 +171,7 @@ typedef Kokkos::TeamPolicy<SpT>::member_type member_type;
 ```
 Readers can consider that the case (a) and (b) are natural use cases that can be arising from applications. However, the case (c) that changes nesting order of team and vector parallel loops may seem to be strange. We explain this on the context of warp-parallel SIMD (or one can think it as SIMT) in the next section.
 
-### Implicit and Explicit Vectorization via SIMD
+## Implicit and Explicit Vectorization via SIMD
 
 Kokkos batched APIs include a SIMD type. Our SIMD type is simple that the object includes a fixed size of an array object matching the hardware vector units. All arithmetic operations between SIMD and built-in data type are overloaded by vector intrinsics such as Intel AVX2 and AVX512. The main reason that we consider this approach is to effectively vectorize a code for tiny matrix problems that cannot be easily vectorized by a compiler (see intel compact page and paper). A SIMD type can be defined and used as follows.
 ```
@@ -268,9 +266,9 @@ Kokkos::parallel_for(policy, KOKKOS_LAMBDA(const member_type &member) {
 ```
 First, we need to choose a different vector size for a different device code. As a host architecture relies on a vector instruction, we use ``vs = 1``. On the other hand, a user should pick a specific vector size, which corresponds to ``threadDim.x`` in CUDA notations (FYI: a Kokkos team size corresponds to ``threadDim.y``). Next, the functor body is separated into two parts. One is variable (matrix and vector) definition; it is either a SIMD view or a strided view. The other part is numeric operation that remains the same for both CPUs and GPUs. One can say that this is not really a single version of codes. However, the corresponding modifications in the functor body are restricted to variable definitions and algorithm expressions (which we would be likely to do more mistakes if we maintain different versions for different architectures) remain the same. Although a single version of numeric code is used, the code is properly vectorized as we use a SIMD type for both devices.
 
-## [[ List of Available Functions | List-Functor-level-Interface-in-Batched-Functions ]]
+# [[ List of Available Functions | List-Functor-level-Interface-in-Batched-Functions ]]
 
-### [[ BLAS and LAPACK  | List-Functor-level-Interface-in-Batched-Functions# ]] 
+## [[ BLAS and LAPACK  | List-Functor-level-Interface-in-Batched-Functions# ]] 
 * [[ [Serial/Team]Copy  | List-Functor-level-Interface-in-Batched-Functions#Copy ]] 
 * [[ [Serial/Team]Scale | List-Functor-level-Interface-in-Batched-Functions#Scale ]] 
 * [[ [Serial/Team]Set   | List-Functor-level-Interface-in-Batched-Functions#Set ]] 
@@ -282,10 +280,10 @@ First, we need to choose a different vector size for a different device code. As
 * [[ [Serial/Team]LU (no pivot) | List-Functor-level-Interface-in-Batched-Functions#LU ]] 
 * [[ [Serial/Team]Trsm  | List-Functor-level-Interface-in-Batched-Functions#Trsm ]] 
 
-### [[ Vector SIMD      | List-Functor-level-Interface-in-Batched-Functions#SIMD ]] 
-### [[ Utils            | List-Functor-level-Interface-in-Batched-Functions#Utils ]]  
+## [[ Vector SIMD      | List-Functor-level-Interface-in-Batched-Functions#SIMD ]] 
+## [[ Utils            | List-Functor-level-Interface-in-Batched-Functions#Utils ]]  
 
-## Footnotes
+# Footnotes
 
 <a name="kj0">0</a>: As an example of the standard batched BLAS interface, here we refer to [Intel batched gemm](https://software.intel.com/en-us/articles/introducing-batch-gemm-operations) and [CUBLAS batched gemm)(https://docs.nvidia.com/cuda/cublas/index.html#cublas-lt-t-gt-gemmbatched).
 
