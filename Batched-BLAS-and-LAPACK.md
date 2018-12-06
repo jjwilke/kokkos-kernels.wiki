@@ -271,7 +271,7 @@ First, we need to choose a different vector size for a different device code. As
 ## List of Available Functions
 
 ### Level 1 
-* [Serial/Team]Copy
+* [[ [Serial/Team]Copy | List-Functor-level-Interface-in-Batched-Functions#kyungjoo2 ]] header test
 * [Serial/Team]Scale
 * [Serial/Team]Set
 
