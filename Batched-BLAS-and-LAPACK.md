@@ -268,24 +268,22 @@ Kokkos::parallel_for(policy, KOKKOS_LAMBDA(const member_type &member) {
 ```
 First, we need to choose a different vector size for a different device code. As a host architecture relies on a vector instruction, we use ``vs = 1``. On the other hand, a user should pick a specific vector size, which corresponds to ``threadDim.x`` in CUDA notations (FYI: a Kokkos team size corresponds to ``threadDim.y``). Next, the functor body is separated into two parts. One is variable (matrix and vector) definition; it is either a SIMD view or a strided view. The other part is numeric operation that remains the same for both CPUs and GPUs. One can say that this is not really a single version of codes. However, the corresponding modifications in the functor body are restricted to variable definitions and algorithm expressions (which we would be likely to do more mistakes if we maintain different versions for different architectures) remain the same. Although a single version of numeric code is used, the code is properly vectorized as we use a SIMD type for both devices.
 
-## List of Available Functions
+## [[ List of Available Functions | List-Functor-level-Interface-in-Batched-Functions ]]
 
-### Level 1 
-* [Serial/Team]Copy
-* [Serial/Team]Scale
-* [Serial/Team]Set
+### [[ BLAS and LAPACK  | List-Functor-level-Interface-in-Batched-Functions# ]] 
+* [[ [Serial/Team]Copy  | List-Functor-level-Interface-in-Batched-Functions#Copy ]] 
+* [[ [Serial/Team]Scale | List-Functor-level-Interface-in-Batched-Functions#Scale ]] 
+* [[ [Serial/Team]Set   | List-Functor-level-Interface-in-Batched-Functions#Set ]] 
 
-### Level 2
-* [Serial/Team]Gemv
-* [Serial/Team]Trsv
+* [[ [Serial/Team]Gemv  | List-Functor-level-Interface-in-Batched-Functions#Gemv ]] 
+* [[ [Serial/Team]Trsv  | List-Functor-level-Interface-in-Batched-Functions#Trsv ]] 
 
-### Level 3
-** [Serial/Team]Gemm
-** [Serial/Team]LU (no pivot)
-** [Serial/Team]Trsm
+* [[ [Serial/Team]Gemm  | List-Functor-level-Interface-in-Batched-Functions#Gemm ]] 
+* [[ [Serial/Team]LU (no pivot) | List-Functor-level-Interface-in-Batched-Functions#LU ]] 
+* [[ [Serial/Team]Trsm  | List-Functor-level-Interface-in-Batched-Functions#Trsm ]] 
 
-### SIMD
-** Vector SIMD (AVX, AVX2 and AVX512)
+### [[ Vector SIMD      | List-Functor-level-Interface-in-Batched-Functions#SIMD ]] 
+### [[ Utils            | List-Functor-level-Interface-in-Batched-Functions#Utils ]]  
 
 ## Footnotes
 
