@@ -1,5 +1,7 @@
 # BLAS and LAPACK Functions
 
+Kokkos Batched APIs are designed and implemented for a specific application needs. Most of functions described here are used to create a block tridiagonal line solver where the blocksizes are tiny. This implies that computational intensity is not so high and we assume that the data fits into a cache. Thus, loop unrolling (``Algo::Blocked``) can be benefitial for some architectures. To the contrary, one may consider the ``Algo::Unblocked`` with a team to increase fine-grained parallelism on Cuda. 
+
 ## AddRadial
 ```
 /// [template]MemberType: member type derived from a team policy
@@ -28,7 +30,7 @@ int TeamCopy<MemberType,TransType>::invoke(const MemberType &member,
                                            const AViewType &A, const BViewType &B);
 
 ```
-Copy the elements of ``A`` into ``B``. The ``TransType`` is either ``Trans::NoTranspose`` or ``Trans::Transpose`` performing ``B=A`` or ``B=A^T``. There must exist assignment operator between the value types of ``A`` and ``B``.
+Copy the elements of ``A`` into ``B`` performing ``B=op(A)``.
 
 ### Headers 
 ```
