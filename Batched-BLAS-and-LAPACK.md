@@ -284,7 +284,7 @@ First, we need to choose a different vector size for a different device code. As
 
 # Footnotes
 
-<a name="kj0">0</a>: As an example of the standard batched BLAS interface, here we refer to [Intel batched gemm](https://software.intel.com/en-us/articles/introducing-batch-gemm-operations) and [CUBLAS batched gemm)(https://docs.nvidia.com/cuda/cublas/index.html#cublas-lt-t-gt-gemmbatched).
+<a name="kj0">0</a>: As an example of the standard batched BLAS interface, here we refer to [Intel batched gemm](https://software.intel.com/en-us/articles/introducing-batch-gemm-operations) and [CUBLAS batched gemm](https://docs.nvidia.com/cuda/cublas/index.html#cublas-lt-t-gt-gemmbatched).
 
 <a name="kj1">1</a>: The design choice of the standard BLAS and LAPACK libraries, which supports column or row major ordering only, may need to be addressed to get more effectively used for broader applications e.g., tensors. There also exist libraries that already supports arbitrary strides [libflame](https://github.com/flame/libflame) and [blis](https://github.com/flame/blis).
 
