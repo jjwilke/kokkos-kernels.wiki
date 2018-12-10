@@ -281,7 +281,6 @@ First, we need to choose a different vector size for a different device code. As
 * [[ [Serial/Team]Trsm  | List-Functor-level-Interface-in-Batched-Functions#Trsm ]] 
 
 ## [[ Vector SIMD      | List-Functor-level-Interface-in-Batched-Functions#SIMD ]] 
-## [[ Utils            | List-Functor-level-Interface-in-Batched-Functions#Utils ]]  
 
 # Footnotes
 
