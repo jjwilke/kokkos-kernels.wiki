@@ -291,3 +291,6 @@ First, we need to choose a different vector size for a different device code. As
 <a name="kj2">2</a>: We provide DLA functions based on application needs. At this moment, our code is used to compute small block matrix problems where the entire matrix can fit into a cache memory.
 
 <a name="kj3">3</a>: [Intel Compact Routines](https://software.intel.com/en-us/articles/intelr-math-kernel-library-introducing-vectorized-compact-routines) and [SC17 paper](https://dl.acm.org/citation.cfm?id=3126941).
+
+
+**SAND2018-14051 W**
