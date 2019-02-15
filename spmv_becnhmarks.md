@@ -7,7 +7,7 @@ The tests are run using Kokkos-Kernels' performance tests: `KokkosSparse_spmv.cp
 
 ### KNL (Bowman)
 
-Batch script used for job submission on KNL:
+Batch script used for job submission on KNL for single vector performance:
 ```
 #!/bin/bash
 #SBATCH -N 1
@@ -46,6 +46,7 @@ export OMP_NUM_THREADS=64
 ./KokkosSparse_spmv.exe -l 100 -s 1000000
 ```
 
+Table of results:
 | Matrix size | 16 threads | 32 threads | 64 threas |
 |-------------|------------|------------|-----------|
 |27,000       | 0.154      | 0.084      | 0.051     |
