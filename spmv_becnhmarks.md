@@ -128,8 +128,8 @@ Tables of results:
 
 `OMP_NUM_THREADS=32`
 
-| Matrix size | 1vectors | 2vectors | 3vectors | 4vectors | 8vectors | 16vectors |
-|-|-|-|-|-|-|
+| Matrix size | 1 vectors | 2 vectors | 3 vectors | 4 vectors | 8 vectors | 16 vectors |
+|-|-|-|-|-|-|-|
 | 27000 | 0.087 | 0.109 | 0.116 | 0.038 | 0.130 | 0.347 |
 | 64000 | 0.160 | 0.239 | 0.256 | 0.071 | 0.321 | 0.956 |
 | 128000 | 0.315 | 0.490 | 0.535 | 0.131 | 0.647 | 2.004 |
