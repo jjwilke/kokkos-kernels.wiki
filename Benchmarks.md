@@ -6,8 +6,8 @@ The features benchmarked for performance tracking are tested on multiple platfor
 You should use the latest version of Kokkos to run benchmarks.
 
 ```
-mkdir $HOME/kokkoskernels_spgemm_benchmark
-cd $HOME/kokkoskernels_spgemm_benchmark
+mkdir $HOME/kokkoskernels_benchmark
+cd $HOME/kokkoskernels_benchmark
 git clone git@github.com:kokkos/kokkos.git
 ```
 
