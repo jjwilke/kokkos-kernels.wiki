@@ -47,15 +47,15 @@ KOKKOSKERNELS_TPLS=mkl #if you want to be able to run mkl functionalities as wel
 ../../scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --with-scalars=${KOKKOSKERNELS_SCALARS} --with-ordinals=${KOKKOSKERNELS_ORDINALS} --with-offsets=${KOKKOSKERNELS_OFFSETS} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX} --with-options=${KOKKOSKERNELS_OPTIONS}  --cxxflags="${CXXFLAGS}" --with-tpls=${KOKKOSKERNELS_TPLS}
 ```
 
-Set the compiler. If you use mkl, export the mkl path. 
+Set the compiler and if you want to use mkl, export the mkl path. 
 ```
-module load intel/compilers/18.0.128
-export MKL_PATH=/home/projects/x86-64-knl/intel/beta/pstudio/2018-B1/compilers_and_libraries_2018.0.061/linux/mkl/
+module load intel/compilers/18.2.199
+export MKL_PATH=/home/projects/x86-64-knl/intel/compilers/2018/mkl
 ```
 
 ### 4. Compile KokkosKernels.
 ```
-cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels/example/buildlib
+cd $HOME/kokkoskernels_benchmark/kokkos-kernels/example/buildlib
 ./compileKokkosKernels.sh
 make build-test -j
 ```
