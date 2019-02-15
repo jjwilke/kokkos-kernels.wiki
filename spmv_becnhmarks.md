@@ -55,4 +55,12 @@ export OMP_NUM_THREADS=64
 |512,000      | 2.661      | 1.409      | 0.932     |
 |1,000,000    | 5.320      | 2.841      | 1.915     |
 
+### SkyLake (Blake)
+
+### Power8 (White)
+
 ## Cuda
+
+### P100 (White)
+
+### V100 (?)
