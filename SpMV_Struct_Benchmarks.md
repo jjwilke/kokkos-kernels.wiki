@@ -1,4 +1,4 @@
-# spmv_struct algorithms performance
+# Structured SpMV algorithms performance
 This page gathers instructions and references to conduct performance tests of the spmv_struct algorithms in Kokkos-Kernels.
 
 ## OpenMP performance
