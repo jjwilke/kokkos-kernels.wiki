@@ -25,7 +25,7 @@ git clone git@github.com:kokkos/kokkos-kernels.git
 
 ### 3. Update the compileKokkosKernels.sh located at example/buildlib.
 ```
-cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels/example/buildlib
+cd $HOME/kokkoskernels_benchmark/kokkos-kernels/example/buildlib
 vi compileKokkosKernels.sh
 ```
 
