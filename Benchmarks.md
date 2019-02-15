@@ -1,6 +1,6 @@
 The features benchmarked for performance tracking are tested on multiple platforms and instructions to perform standard build and tests are gathered here as they are common to all benchmarks. If a particular kernel needs specific settings to be benchmarked, it will be specified on the kernel benchmark page.
 
-# KNL setup (Bowman)
+# Architecture agnostic steps
 ### 1. Set up Kokkos
 
 You can use the latest version of Kokkos. The experiments of the paper "Multi-threaded Sparse Matrix-Matrix Multiplication for Many-Core and GPU Architectures" uses kokkos-version: 2.04.04
@@ -25,6 +25,8 @@ Checkout the develop branch.
 cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels
 git checkout develop
 ```
+
+# KNL setup (Bowman)
 
 ### 3. Update the compileKokkosKernels.sh located at example/buildlib.
 ```
