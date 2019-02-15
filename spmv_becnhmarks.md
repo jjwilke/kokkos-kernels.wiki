@@ -57,7 +57,7 @@ Table of results:
 |512,000      | 2.661      | 1.409      | 0.932     |
 |1,000,000    | 5.320      | 2.841      | 1.915     |
 
-The batch scripts used to generate the tables below can be found here: OMP_16, OMP_32 and OMP_64, a post-processing python script to format the output data in tables can be found [here](make_table.py)
+The batch scripts used to generate the tables below can be found here: [OMP_16](run_bowman_spmv_mv_omp16.slurm), [OMP_32](run_bowman_spmv_mv_omp32.slurm) and [OMP_64](run_bowman_spmv_mv_omp64.slurm), a post-processing python script to format the output data in tables can be found [here](make_table.py), I was lazy so you need to manually modify make_table.py to process each output file.
 
 Tables of results:
 
