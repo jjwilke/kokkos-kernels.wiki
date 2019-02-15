@@ -1,12 +1,10 @@
 The features benchmarked for performance tracking are tested on multiple platforms and instructions to perform standard build and tests are gathered here as they are common to all benchmarks. If a particular kernel needs specific settings to be benchmarked, it will be specified on the kernel benchmark page.
 
-# Architecture agnostic steps
-
 You should use the latest version of Kokkos and Kokkos-Kernels to run benchmarks and ideally use the `master` branch but if you are looking for the very latest updates, you can also attempt the `develop` branch.
 
 In these instructions, the assumption is that the benchmarks will be setup in `$HOME/kokkoskernels_benchmark`.
 
-### 1. Get Kokkos
+## 1. Get Kokkos
 
 ```
 mkdir $HOME/kokkoskernels_benchmark
@@ -14,21 +12,20 @@ cd $HOME/kokkoskernels_benchmark
 git clone git@github.com:kokkos/kokkos.git
 ```
 
-### 2. Get KokkosKernels
+## 2. Get KokkosKernels
 
 ```
 cd $HOME/kokkoskernels_benchmark
 git clone git@github.com:kokkos/kokkos-kernels.git
 ```
 
-# KNL setup (Bowman)
-
-### 3. Update the compileKokkosKernels.sh located at example/buildlib.
+## 3. Update the compileKokkosKernels.sh located at example/buildlib.
 ```
 cd $HOME/kokkoskernels_benchmark/kokkos-kernels/example/buildlib
 vi compileKokkosKernels.sh
 ```
 
+### KNL setup (Bowman)
 Below is the example of compileKokkosKernels.sh for KNLs. 
 ```
 KOKKOS_PATH=${HOME}/kokkoskernels_spgemm_benchmark/kokkos #path to kokkos source
@@ -53,17 +50,17 @@ module load intel/compilers/18.2.199
 export MKL_PATH=/home/projects/x86-64-knl/intel/compilers/2018/mkl
 ```
 
-### 4. Compile KokkosKernels.
+### Skylake setup (Blake)
+
+### Power8 setup (White)
+
+### P100 setup (White)
+
+### V100 (?)
+
+## 4. Compile KokkosKernels.
 ```
 cd $HOME/kokkoskernels_benchmark/kokkos-kernels/example/buildlib
 ./compileKokkosKernels.sh
 make build-test -j
 ```
-
-# Skylake setup (Blake)
-
-# Power8 setup (White)
-
-# P100 setup (White)
-
-# V100 (?)
