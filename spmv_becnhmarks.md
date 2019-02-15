@@ -106,6 +106,7 @@ Tables of results:
 First single vector algorithm
 
 | Matrix size | Time |
+|-|-|
 | 27,000 | 0.028 |
 | 64,000 | 0.070 |
 | 128,000 | 0.118 |
