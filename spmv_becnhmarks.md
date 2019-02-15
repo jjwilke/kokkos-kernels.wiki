@@ -116,7 +116,7 @@ Tables of results:
 
 `OMP_NUM_THREADS=16`
 
-| Matrix size | 1vectors | 2vectors | 3vectors | 4vectors | 8vectors | 16vectors |
+| Matrix size | 1 vectors | 2 vectors | 3 vectors | 4 vectors | 8 vectors | 16 vectors |
 |-|-|-|-|-|-|-|
 | 27000 | 0.158 | 0.206 | 0.226 | 0.062 | 0.297 | 0.687 |
 | 64000 | 0.312 | 0.483 | 0.526 | 0.127 | 0.641 | 1.950 |
@@ -139,7 +139,7 @@ Tables of results:
 
 `OMP_NUM_THREADS=64`
 
-| Matrix size | 1vectors | 2vectors | 3vectors | 4vectors | 8vectors | 16vectors |
+| Matrix size | 1 vectors | 2 vectors | 3 vectors | 4 vectors | 8 vectors | 16 vectors |
 |-|-|-|-|-|-|-|
 | 27000 | 0.051 | 0.070 | 0.077 | 0.027 | 0.080 | 0.230 |
 | 64000 | 0.088 | 0.125 | 0.137 | 0.042 | 0.169 | 0.536 |
