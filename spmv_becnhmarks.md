@@ -47,6 +47,7 @@ export OMP_NUM_THREADS=64
 ```
 
 Table of results:
+
 | Matrix size | 16 threads | 32 threads | 64 threas |
 |-------------|------------|------------|-----------|
 |27,000       | 0.154      | 0.084      | 0.051     |
