@@ -125,6 +125,7 @@ module load cuda/9.2.148
 ```
 
 ### V100 (?)
+V100 benchmarks are expected later this year (2019).
 
 ## 4. Compile KokkosKernels.
 ```
