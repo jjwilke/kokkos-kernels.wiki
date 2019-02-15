@@ -57,6 +57,73 @@ Table of results:
 |512,000      | 2.661      | 1.409      | 0.932     |
 |1,000,000    | 5.320      | 2.841      | 1.915     |
 
+Batch script used for job submission on KNL for multiple vectors performance:
+```
+#!/bin/bash
+#SBATCH -N 1
+#SBATCH -p knl-alpha
+#SBATCH --time=12:00:00
+
+module load intel/compilers/18.2.199
+
+cd $HOME/kokkoskernels_benchmark/kokkos-kernels/example/buildlib/perf_test
+
+export OMP_PLACES=threads
+export OMP_PROC_BIND=spread 
+
+export OMP_NUM_THREADS=16
+./KokkosSparse_spmv_mv.exe -l 100 -s 27000   -v 1
+./KokkosSparse_spmv_mv.exe -l 100 -s 64000   -v 1
+./KokkosSparse_spmv_mv.exe -l 100 -s 128000  -v 1
+./KokkosSparse_spmv_mv.exe -l 100 -s 216000  -v 1
+./KokkosSparse_spmv_mv.exe -l 100 -s 512000  -v 1
+./KokkosSparse_spmv_mv.exe -l 100 -s 1000000 -v 1
+./KokkosSparse_spmv_mv.exe -l 100 -s 27000   -v 2
+./KokkosSparse_spmv_mv.exe -l 100 -s 64000   -v 2
+./KokkosSparse_spmv_mv.exe -l 100 -s 128000  -v 2
+./KokkosSparse_spmv_mv.exe -l 100 -s 216000  -v 2
+./KokkosSparse_spmv_mv.exe -l 100 -s 512000  -v 2
+./KokkosSparse_spmv_mv.exe -l 100 -s 1000000 -v 2
+./KokkosSparse_spmv_mv.exe -l 100 -s 27000   -v 3
+./KokkosSparse_spmv_mv.exe -l 100 -s 64000   -v 3
+./KokkosSparse_spmv_mv.exe -l 100 -s 128000  -v 3
+./KokkosSparse_spmv_mv.exe -l 100 -s 216000  -v 3
+./KokkosSparse_spmv_mv.exe -l 100 -s 512000  -v 3
+./KokkosSparse_spmv_mv.exe -l 100 -s 1000000 -v 3
+./KokkosSparse_spmv_mv.exe -l 100 -s 27000   -v 4
+./KokkosSparse_spmv_mv.exe -l 100 -s 64000   -v 4
+./KokkosSparse_spmv_mv.exe -l 100 -s 128000  -v 4
+./KokkosSparse_spmv_mv.exe -l 100 -s 216000  -v 4
+./KokkosSparse_spmv_mv.exe -l 100 -s 512000  -v 4
+./KokkosSparse_spmv_mv.exe -l 100 -s 1000000 -v 4
+./KokkosSparse_spmv_mv.exe -l 100 -s 27000   -v 8
+./KokkosSparse_spmv_mv.exe -l 100 -s 64000   -v 8
+./KokkosSparse_spmv_mv.exe -l 100 -s 128000  -v 8
+./KokkosSparse_spmv_mv.exe -l 100 -s 216000  -v 8
+./KokkosSparse_spmv_mv.exe -l 100 -s 512000  -v 8
+./KokkosSparse_spmv_mv.exe -l 100 -s 1000000 -v 8
+./KokkosSparse_spmv_mv.exe -l 100 -s 27000   -v 16
+./KokkosSparse_spmv_mv.exe -l 100 -s 64000   -v 16
+./KokkosSparse_spmv_mv.exe -l 100 -s 128000  -v 16
+./KokkosSparse_spmv_mv.exe -l 100 -s 216000  -v 16
+./KokkosSparse_spmv_mv.exe -l 100 -s 512000  -v 16
+./KokkosSparse_spmv_mv.exe -l 100 -s 1000000 -v 16
+
+## same thing repeated for examples with 32 and 64 threads
+```
+
+Table of results:
+
+| Matrix size | 16 threads | 32 threads | 64 threas |
+|-------------|------------|------------|-----------|
+|27,000       | 0.154      | 0.084      | 0.051     |
+|64,000       | 0.310      | 0.155      | 0.091     |
+|128,000      | 0.664      | 0.311      | 0.158     |
+|216,000      | 1.081      | 0.570      | 0.329     |
+|512,000      | 2.661      | 1.409      | 0.932     |
+|1,000,000    | 5.320      | 2.841      | 1.915     |
+
+
 ### SkyLake (Blake)
 
 ### Power8 (White)
