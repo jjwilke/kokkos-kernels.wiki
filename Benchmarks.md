@@ -14,7 +14,7 @@ git clone git@github.com:kokkos/kokkos.git
 ### 2. Get KokkosKernels
 
 ```
-cd $HOME/kokkoskernels_spgemm_benchmark
+cd $HOME/kokkoskernels_benchmark
 git clone git@github.com:kokkos/kokkos-kernels.git
 ```
 
