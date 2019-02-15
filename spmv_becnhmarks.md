@@ -115,6 +115,7 @@ export OMP_NUM_THREADS=16
 Tables of results:
 
 `OMP_NUM_THREADS=16`
+
 | Matrix size | 1 vector   | 2 vectors  | 3 vectors  | 4 vectors  | 8 vectors  | 16 vectors |
 |-------------|------------|------------|------------|------------|------------|------------|
 |27,000       | 0.158      | 0.206      | 0.226      |       | 0.297      | 0.606      |
