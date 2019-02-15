@@ -16,32 +16,34 @@ Batch script used for job submission on KNL:
 
 module load intel/compilers/18.2.199
 
+cd $HOME/kokkoskernels_benchmark/kokkos-kernels/example/buildlib/perf_test
+
 export OMP_PLACES=threads
 export OMP_PROC_BIND=spread 
 
 export OMP_NUM_THREADS=16
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 27000  
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 64000  
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 128000 
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 216000 
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 512000 
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 1000000
+./perf_test/KokkosSparse_spmv.exe -l 100 -s 27000  
+./KokkosSparse_spmv.exe -l 100 -s 64000  
+./perf_test/KokkosSparse_spmv.exe -l 100 -s 128000 
+./perf_test/KokkosSparse_spmv.exe -l 100 -s 216000 
+./KokkosSparse_spmv.exe -l 100 -s 512000 
+./KokkosSparse_spmv.exe -l 100 -s 1000000
 
 export OMP_NUM_THREADS=32
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 27000  
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 64000  
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 128000 
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 216000 
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 512000 
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 1000000
+./KokkosSparse_spmv.exe -l 100 -s 27000  
+./KokkosSparse_spmv.exe -l 100 -s 64000  
+./KokkosSparse_spmv.exe -l 100 -s 128000 
+./KokkosSparse_spmv.exe -l 100 -s 216000 
+./KokkosSparse_spmv.exe -l 100 -s 512000 
+./KokkosSparse_spmv.exe -l 100 -s 1000000
 
 export OMP_NUM_THREADS=64
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 27000  
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 64000  
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 128000 
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 216000 
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 512000 
-/home/lberge/kk_lucbv_build/bowman/intel_18_2_199/perf_test/KokkosSparse_spmv.exe -l 100 -s 1000000
+./KokkosSparse_spmv.exe -l 100 -s 27000  
+./KokkosSparse_spmv.exe -l 100 -s 64000  
+./KokkosSparse_spmv.exe -l 100 -s 128000 
+./KokkosSparse_spmv.exe -l 100 -s 216000 
+./KokkosSparse_spmv.exe -l 100 -s 512000 
+./KokkosSparse_spmv.exe -l 100 -s 1000000
 ```
 
 | Matrix size | 16 threads | 32 threads | 64 threas |
