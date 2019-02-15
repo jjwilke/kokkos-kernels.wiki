@@ -1,9 +1,10 @@
 The features benchmarked for performance tracking are tested on multiple platforms and instructions to perform standard build and tests are gathered here as they are common to all benchmarks. If a particular kernel needs specific settings to be benchmarked, it will be specified on the kernel benchmark page.
 
 # Architecture agnostic steps
-### 1. Get Kokkos
 
-You should use the latest version of Kokkos to run benchmarks.
+You should use the latest version of Kokkos and Kokkos-Kernels to run benchmarks and ideally use the `master` branch but if you are looking for the very latest updates, you can also attempt the `develop` branch.
+
+### 1. Get Kokkos
 
 ```
 mkdir $HOME/kokkoskernels_benchmark
