@@ -15,5 +15,5 @@
 # **[[Benchmarks|Benchmarks]]**
 * ## **[[BLAS|Benchmarks::BLAS]]**
 * ## **[[SPARSE|Benchmarks::SPARSE]]**
-  * ### **[[Spmv|blah]]**
+  * ### **[[Spmv|spmv_becnhmarks]]**
 * ## **[[GRAPH|Benchmarks::GRAPH]]**
