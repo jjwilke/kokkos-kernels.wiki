@@ -3,7 +3,7 @@ The features benchmarked for performance tracking are tested on multiple platfor
 # Architecture agnostic steps
 ### 1. Set up Kokkos
 
-You can use the latest version of Kokkos. The experiments of the paper "Multi-threaded Sparse Matrix-Matrix Multiplication for Many-Core and GPU Architectures" uses kokkos-version: 2.04.04
+You should use the latest version of Kokkos to run benchmarks.
 
 ```
 mkdir $HOME/kokkoskernels_spgemm_benchmark
