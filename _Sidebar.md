@@ -15,5 +15,7 @@
 # **[[Benchmarks|Benchmarks]]**
 * ## **[[BLAS|Benchmarks::BLAS]]**
 * ## **[[SPARSE|Benchmarks::SPARSE]]**
-  * ### **[[Spmv|spmv_becnhmarks]]**
+  * ### **[[SpMV|spmv_becnhmarks]]**
+  * ### **[[SpMV struct|]]**
+  * ### **[[SpGEMM|SpGEMM_Benchmarks]]**
 * ## **[[GRAPH|Benchmarks::GRAPH]]**
