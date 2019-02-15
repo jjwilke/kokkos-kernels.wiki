@@ -1,7 +1,7 @@
 The features benchmarked for performance tracking are tested on multiple platforms and instructions to perform standard build and tests are gathered here as they are common to all benchmarks. If a particular kernel needs specific settings to be benchmarked, it will be specified on the kernel benchmark page.
 
 # Architecture agnostic steps
-### 1. Set up Kokkos
+### 1. Get Kokkos
 
 You should use the latest version of Kokkos to run benchmarks.
 
@@ -16,14 +16,6 @@ git clone git@github.com:kokkos/kokkos.git
 ```
 cd $HOME/kokkoskernels_benchmark
 git clone git@github.com:kokkos/kokkos-kernels.git
-```
-
-Currently KokkosKernels-spgemm updates are not on the master branch yet (12/20/2017). 
-Checkout the develop branch.
-
-```
-cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels
-git checkout develop
 ```
 
 # KNL setup (Bowman)
