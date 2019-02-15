@@ -22,10 +22,10 @@ export OMP_PLACES=threads
 export OMP_PROC_BIND=spread 
 
 export OMP_NUM_THREADS=16
-./perf_test/KokkosSparse_spmv.exe -l 100 -s 27000  
+./KokkosSparse_spmv.exe -l 100 -s 27000  
 ./KokkosSparse_spmv.exe -l 100 -s 64000  
-./perf_test/KokkosSparse_spmv.exe -l 100 -s 128000 
-./perf_test/KokkosSparse_spmv.exe -l 100 -s 216000 
+./KokkosSparse_spmv.exe -l 100 -s 128000 
+./KokkosSparse_spmv.exe -l 100 -s 216000 
 ./KokkosSparse_spmv.exe -l 100 -s 512000 
 ./KokkosSparse_spmv.exe -l 100 -s 1000000
 
