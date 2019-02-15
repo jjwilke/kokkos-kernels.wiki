@@ -28,12 +28,12 @@ vi compileKokkosKernels.sh
 ### KNL setup (Bowman)
 Below is the example of compileKokkosKernels.sh for KNLs. 
 ```
-KOKKOS_PATH=${HOME}/kokkoskernels_spgemm_benchmark/kokkos #path to kokkos source
+KOKKOS_PATH=${HOME}/kokkoskernels_benchmark/kokkos #path to kokkos source
 KOKKOSKERNELS_SCALARS='double' #we only need double
 KOKKOSKERNELS_LAYOUTS=LayoutLeft #the layout types to instantiate.
 KOKKOSKERNELS_ORDINALS=int #ordinal types to instantiate
 KOKKOSKERNELS_OFFSETS=int #offset types to instantiate
-KOKKOSKERNELS_PATH=${HOME}/kokkoskernels_spgemm_benchmark/kokkos-kernels #path to kokkos-kernels top directory.
+KOKKOSKERNELS_PATH=${HOME}/kokkoskernels_benchmark/kokkos-kernels #path to kokkos-kernels top directory.
 KOKKOSKERNELS_OPTIONS=eti-only #options for kokkoskernels  
 CXXFLAGS="-Wall -pedantic -Werror -O3 -g -Wshadow -Wsign-compare -Wignored-qualifiers -Wempty-body -Wclobbered -Wuninitialized"
 CXX=icpc
@@ -55,12 +55,12 @@ export MKL_PATH=/home/projects/x86-64-knl/intel/compilers/2018/mkl
 ### Power8 setup (White)
 Below is the example of compileKokkosKernels.sh for Power8 with OpenMP execution space. 
 ```
-KOKKOS_PATH=${HOME}/kokkoskernels_spgemm_benchmark/kokkos #path to kokkos source
+KOKKOS_PATH=${HOME}/kokkoskernels_benchmark/kokkos #path to kokkos source
 KOKKOSKERNELS_SCALARS='double' #we only need double
 KOKKOSKERNELS_LAYOUTS=LayoutLeft #the layout types to instantiate.
 KOKKOSKERNELS_ORDINALS=int #ordinal types to instantiate
 KOKKOSKERNELS_OFFSETS=int #offset types to instantiate
-KOKKOSKERNELS_PATH=${HOME}/kokkoskernels_spgemm_benchmark/kokkos-kernels #path to kokkos-kernels top directory.
+KOKKOSKERNELS_PATH=${HOME}/kokkoskernels_benchmark/kokkos-kernels #path to kokkos-kernels top directory.
 KOKKOSKERNELS_OPTIONS=eti-only #options for kokkoskernels  
 CXXFLAGS="-Wall -pedantic -Werror -O3 -g -Wshadow -Wsign-compare -Wignored-qualifiers -Wempty-body -Wclobbered -Wuninitialized"
 CXX=g++
@@ -73,7 +73,7 @@ KOKKOSKERNELS_TPLS=""
 
 Set the compiler. 
 ```
-module load gcc/5.4.0
+module load gcc/7.2.0
 ```
 
 ### P100 setup (White)
