@@ -103,6 +103,18 @@ Tables of results:
 
 ### P100 (White)
 
+First single vector algorithm
+
+| Matrix size | Time |
+| 27,000 | 0.028 |
+| 64,000 | 0.070 |
+| 128,000 | 0.118 |
+| 216,000 | 0.178 |
+| 512,000 | 0.405 |
+| 1,000,000 | 0.786 |
+
+Second multiple vector algorithm
+
 | Matrix size | 1 vectors | 2 vectors | 3 vectors | 4 vectors | 8 vectors | 16 vectors |
 |-|-|-|-|-|-|-|
 | 27000 | 0.028 | 0.021 | 0.021 | 0.019 | 0.022 | 0.024 |
