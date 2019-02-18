@@ -19,5 +19,4 @@
   * ### **[[SpMV|spmv_becnhmarks]]**
   * ### **[[SpMV struct|spmv_struct_benchmarks]]**
   * ### **[[SpGEMM|SpGEMM_Benchmarks]]**
-<details>
 * ## **[[GRAPH|Benchmarks::GRAPH]]**
