@@ -99,6 +99,30 @@ Tables of results:
 
 ### Power8 (White)
 
+Based on a Power8 architecture with two sockets and 8 cores per socket two tests are performed, one with 8 thread and one with 16 threads, results are presented in the table below.
+
+`OMP_NUM_THREADS=8`
+
+| Matrix size | 1 vectors | 2 vectors | 3 vectors | 4 vectors | 8 vectors | 16 vectors |
+|-|-|-|-|-|-|-|
+| 27000 | 0.071 | 0.129 | 0.138 | 0.146 | 0.281 | 0.492 |
+| 64000 | 0.149 | 0.277 | 0.310 | 0.437 | 0.645 | 1.290 |
+| 128000 | 0.291 | 0.552 | 0.603 | 1.178 | 1.399 | 3.349 |
+| 216000 | 0.481 | 0.907 | 1.246 | 1.160 | 2.401 | 4.904 |
+| 512000 | 1.169 | 2.352 | 3.314 | 4.087 | 9.281 | 23.499 |
+| 1000000 | 2.393 | 6.369 | 8.221 | 10.120 | 18.396 | 38.557 |
+
+`OMP_NUM_THREADS=16`
+
+| Matrix size | 1 vectors | 2 vectors | 3 vectors | 4 vectors | 8 vectors | 16 vectors |
+|-|-|-|-|-|-|-|
+| 27000 | 0.051 | 0.079 | 0.085 | 0.100 | 0.169 | 0.293 |
+| 64000 | 0.084 | 0.148 | 0.160 | 0.169 | 0.321 | 0.674 |
+| 128000 | 0.155 | 0.286 | 0.313 | 0.385 | 0.757 | 1.886 |
+| 216000 | 0.247 | 0.467 | 0.517 | 0.618 | 1.184 | 2.308 |
+| 512000 | 0.589 | 1.189 | 1.580 | 1.944 | 4.601 | 13.182 |
+| 1000000 | 1.213 | 3.107 | 4.014 | 4.912 | 9.852 | 19.974 |
+
 ## Cuda
 
 ### P100 (White)
