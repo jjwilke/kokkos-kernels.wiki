@@ -97,6 +97,17 @@ Tables of results:
 
 ### SkyLake (Blake)
 
+`OMP_NUM_THREADS=16`
+
+| Matrix size | 1 vectors | 2 vectors | 3 vectors | 4 vectors | 8 vectors | 16 vectors |
+|-|-|-|-|-|-|-|
+| 27000 | 0.029 | 0.083 | 0.077 | 0.074 | 0.143 | 0.248 |
+| 64000 | 0.053 | 0.162 | 0.124 | 0.185 | 0.337 | 0.729 |
+| 128000 | 0.102 | 0.274 | 0.250 | 0.338 | 0.693 | 1.504 |
+| 216000 | 0.166 | 0.465 | 0.510 | 0.593 | 1.019 | 2.186 |
+| 512000 | 0.484 | 1.179 | 1.406 | 1.614 | 3.141 | 11.179 |
+| 1000000 | 1.327 | 2.350 | 2.654 | 3.111 | 6.785 | 25.661 |
+
 ### Power8 (White)
 
 Based on a Power8 architecture with two sockets and 8 cores per socket two tests are performed, one with 8 thread and one with 16 threads, results are presented in the table below.
