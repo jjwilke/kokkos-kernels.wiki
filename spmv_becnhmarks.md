@@ -132,6 +132,15 @@ Reference implementation:
 | 512000 | 0.493 | 0.892 | 1.192 | 1.559 | 2.806 | 8.179 |
 | 1000000 | 1.122 | 1.786 | 2.408 | 3.010 | 5.614 | 22.811 |
 
+| Matrix size | 1 vectors | 2 vectors | 3 vectors | 4 vectors | 8 vectors | 16 vectors |
+|-|-|-|-|-|-|-|
+| 27000 | 0.029 | 0.047 | 0.054 | 0.073 | 0.101 | 0.182 |
+| 64000 | 0.052 | 0.097 | 0.119 | 0.177 | 0.367 | 0.724 |
+| 128000 | 0.102 | 0.195 | 0.246 | 0.344 | 0.607 | 1.807 |
+| 216000 | 0.167 | 0.332 | 0.431 | 0.567 | 0.981 | 2.097 |
+| 512000 | 0.494 | 0.888 | 1.199 | 1.528 | 2.955 | 8.248 |
+| 1000000 | 1.111 | 1.791 | 2.400 | 3.004 | 5.744 | 23.199 |
+
 ### Power8 (White)
 
 Based on a Power8 architecture with two sockets and 8 cores per socket two tests are performed, one with 8 thread and one with 16 threads, results are presented in the table below.
