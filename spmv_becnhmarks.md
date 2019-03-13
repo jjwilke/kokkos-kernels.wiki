@@ -99,7 +99,8 @@ Tables of results:
 
 `OMP_NUM_THREADS=16`
 
-New algorithm
+New algorithm:
+
 | Matrix size | 1 vectors | 2 vectors | 3 vectors | 4 vectors | 8 vectors | 16 vectors |
 |-|-|-|-|-|-|-|
 | 27000 | 0.028 | 0.054 | 0.059 | 0.071 | 0.130 | 0.266 |
@@ -109,7 +110,8 @@ New algorithm
 | 512000 | 0.481 | 0.911 | 1.175 | 1.632 | 3.611 | 13.920 |
 | 1000000 | 1.094 | 1.837 | 2.371 | 2.883 | 6.198 | 25.171 |
 
-Reference implementation
+Reference implementation:
+
 | Matrix size | 1 vectors | 2 vectors | 3 vectors | 4 vectors | 8 vectors | 16 vectors |
 |-|-|-|-|-|-|-|
 | 27000 | 0.029 | 0.046 | 0.054 | 0.074 | 0.099 | 0.186 |
