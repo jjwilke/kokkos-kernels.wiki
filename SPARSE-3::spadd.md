@@ -3,6 +3,7 @@
 Header File: `KokkosSparse_spadd.hpp`
 
 Usage: `KokkosSparse::spadd_symbolic(handle, a_rowmap, a_entries, b_rowmap, b_entries, c_rowmap);`
+
 Usage: `KokkosSparse::spadd_numeric(handle, a_rowmap, a_entries, a_values, alpha, b_rowmap, b_entries, b_values, beta, c_rowmap, c_entries, c_values);`
 
 Add two sparse matrices.
