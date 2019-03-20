@@ -13,6 +13,14 @@ This Section documents the public user interface of KokkosKernels.
   Block structured BLAS like operations. 
 
 ## **[[SPARSE|SPARSE]]**
+* ### **[[SPARSE-1|SPARSE#sparse-1-kernels]]** 
+  SPARSE-1 type vector - vector operations.
+* ### **[[SPARSE-2|SPARSE#sparse-2-kernels]]** 
+  SPARSE-2 type matrix - vector operations.
+* ### **[[SPARSE-3|SPARSE#sparse-3-kernels]]** 
+  SPARSE-3 type matrix - matrix operations.
+* ### **[[SPARSE-Extras|SPARSE#sparse-extra-kernels]]** 
+  Block structured SPARSE like operations. 
 
 ## **[[GRAPH|GRAPH]]**
 
