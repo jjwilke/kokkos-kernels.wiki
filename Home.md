@@ -38,9 +38,14 @@ to canonical math libraries on various hardware platforms.
 
 # [The Kokkos Eco-System](https://github.com/kokkos)
 
-The KokkosKernels libraryis not the only resource available. In addition to the 
+The KokkosKernels library is not the only resource available. In addition to the 
 Kokkos Programming model there are a number of auxiliary projects which could be
 useful to developers.
+
+## [Kokkos](https://github.com/kokkos/kokkos)
+
+Kokkos - the Core library implements a programming model in C++ for writing performance portable
+applications targeting all major HPC platforms.
 
 ## [Kokkos-Tools](https://github.com/kokkos/kokkos-tools)
 
