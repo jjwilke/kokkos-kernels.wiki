@@ -22,7 +22,7 @@ spmv(const char mode[],
 
   * InputMode: "N" for no transpose, "T" for transpose, or "C" for conjugate transpose.
   * InputScalarType: Scalar multiplier for InputMatrix
-  * InputMatrix: A rank-2 `Kokkos::View`
+  * InputMatrix: A `KokkosSparse::CrsMatrix`
   * InputVector: A rank-1 or rank-2 `Kokkos::View` with non-const data type.
   * InputScalarType Scalar multiplier for InputVector
   * Input/OutputVector: A rank-1 or rank-2 `Kokkos::View` with non-const data type.
