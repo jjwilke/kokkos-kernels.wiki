@@ -3,6 +3,7 @@
 Header File: `KokkosSparse_spgemm.hpp`
 
 Usage: `KokkosSparse::spgemm_symbolic(handle, m, n, k, row_mapA, entriesA, transposeA, row_mapB, entriesB, transposeB, row_mapC);`
+
 Usage: `KokkosSparse::spgemm_numeric(handle, m, n, k, row_mapA, entriesA, valuesA, transposeA, row_mapB, entriesB, valuesB, transposeB, row_mapC, entriesC, valuesC);`
 
 Add two sparse matrices.
