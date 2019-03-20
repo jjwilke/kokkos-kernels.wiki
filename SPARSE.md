@@ -15,8 +15,8 @@ Functions in this category are the equivalent of standard SPARSE-2 type function
 Functions in this category are the equivalent of standard SPARSE-3 type functions.
 
 ## Functions: 
-* [[spadd|SPARSE-3::spadd_]] Matrix Matrix Addition - symbolic and numeric phases
-* [[spgemm|SPARSE-3::spgemm_]] Matrix Matrix Multiplication - symbolic and numeric phases
+* [[spadd|SPARSE-3::spadd]] Matrix Matrix Addition - symbolic and numeric phases
+* [[spgemm|SPARSE-3::spgemm]] Matrix Matrix Multiplication - symbolic and numeric phases
 
 
 # SPARSE Extra Kernels

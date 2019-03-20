@@ -1,4 +1,4 @@
-# KokkosSparse::spadd_()
+# KokkosSparse::spadd()
 
 Header File: `KokkosSparse_spadd.hpp`
 

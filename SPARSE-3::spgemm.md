@@ -1,4 +1,4 @@
-# KokkosSparse::spgemm_()
+# KokkosSparse::spgemm()
 
 Header File: `KokkosSparse_spgemm.hpp`
 
