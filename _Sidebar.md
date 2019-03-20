@@ -10,6 +10,9 @@
   * ### **[[BLAS-3|BLAS#blas-3-kernels]]**
 * ## **[[Batched BLAS and LAPACK|Batched-BLAS-and-LAPACK]]**
 * ## **[[SPARSE|SPARSE]]**
+  * ### **[[SPARSE-1|SPARSE#sparse-1-kernels]]**
+  * ### **[[SPARSE-2|SPARSE#sparse-2-kernels]]**
+  * ### **[[SPARSE-3|SPARSE#sparse-3-kernels]]**
 * ## **[[GRAPH|GRAPH]]**
 
 # **[[Benchmarks|Benchmarks]]**
