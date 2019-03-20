@@ -23,4 +23,5 @@ This Section documents the public user interface of KokkosKernels.
   Block structured SPARSE like operations. 
 
 ## **[[GRAPH|GRAPH]]**
+* ### **[[GraphColoring D1|GRAPH#distance-1-graph-coloring]]** 
 
