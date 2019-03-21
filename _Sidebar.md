@@ -1,6 +1,6 @@
 # **[[Home|Home]]:**
 # **[[Using KokkosKernels|UsingKokkosKernels]]**
-* ## **[[Compiling|Compilation]]**
+* ## **[[Compiling|Compiling]]**
 * ## **[[Installing|Installation]]**
 * ## **[[Integration|Integration]]**
 # **[[API Reference|APIReference]]**
