@@ -20,7 +20,7 @@ The easiest way to build KokkosKernels as a library (or for unit-testing) is to 
 
 A list of options that can be set via command-line arguments can be seen by passing the `--help` flag:
 
-    `${KOKKOSKERNELS_PATH}/generate_makefile.bash --help`
+    ${KOKKOSKERNELS_PATH}/generate_makefile.bash --help
 
 
 ### Build instructions:
@@ -34,18 +34,22 @@ Variable names for supported architectures and recognized by the `generate_makef
 #### Basic steps for building stand-alone KokkosKernels:
 
   1. Create a build directory and cd there - the path to this directory will be referred to as `KOKKOSKERNELS_BUILD_PATH`
+
      `mkdir $KOKKOSKERNELS_BUILD_PATH/build`
+
      `cd $KOKKOSKERNELS_BUILD_PATH/build`
+
   2. Run the `generate_makefile.bash` script, or your own script that calls it, with desired options to generate a Makefile (see the following section for examples)
   3. Build and install the library
+
      `make install-lib`
 
 
 #### Sample scripts for calling `generate_makefile.bash` with different sets of options:
 
 ##### OpenMP backend, g++ compiler, Intel Skylake architecture:
-     `script_for_generating_makefile.sh`
-     ```sh
+**script_for_generating_makefile.sh**
+
      KOKKOS_PATH=${HOME}/kokkos #path to kokkos source
      KOKKOSKERNELS_PATH=${HOME}/kokkos-kernels #path to kokkos source
      CXX=g++
@@ -53,11 +57,11 @@ Variable names for supported architectures and recognized by the `generate_makef
      KOKKOS_ARCHS="SKX"
      
      ${KOKKOSKERNELS_PATH}/scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX}
-     ```
+
 
 ##### Cuda and Serial backends, nvcc_wrapper compiler, Power8 and Volta sm_70 architectures, various compilation flags
-     `script_for_generating_makefile.sh`
-     ```sh
+**script_for_generating_makefile.sh**
+
      KOKKOS_PATH=${HOME}/kokkos #path to kokkos source
      KOKKOSKERNELS_PATH=${HOME}/kokkos-kernels #path to kokkos source
      CXX=${KOKKOS_PATH}/bin/nvcc_wrapper
@@ -66,11 +70,11 @@ Variable names for supported architectures and recognized by the `generate_makef
      CXXFLAGS="-pedantic -O3 -g -Wshadow -Wsign-compare -Wtype-limits -Wuninitialized"
 
      ${KOKKOSKERNELS_PATH}/scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX} --cxxflags="${CXXFLAGS}"
-     ```
+
 
 ##### Cuda and Serial backends, nvcc_wrapper compiler, Power8 and Volta sm_70 architectures, cuBLAS TPL enabled
-     `script_for_generating_makefile.sh`
-     ```sh
+**script_for_generating_makefile.sh**
+
      KOKKOS_PATH=${HOME}/kokkos #path to kokkos source
      KOKKOSKERNELS_PATH=${HOME}/kokkos-kernels #path to kokkos source
      CXX=${KOKKOS_PATH}/bin/nvcc_wrapper
@@ -79,13 +83,13 @@ Variable names for supported architectures and recognized by the `generate_makef
      KOKKOSKERNELS_TPLS="cusparse"
 
      ${KOKKOSKERNELS_PATH}/scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX} --with-tpls=${KOKKOSKERNELS_TPLS}
-     ```
+
 
 ##### OpenMP and Serial backends, Intel icpc compiler, Intel KNL architecture, MKL TPL enabled, various other options
 
-     `intel_mkl.sh`
-     ```sh
-     `export MKL_PATH=${MKLROOT}`
+**intel_mkl.sh**
+
+     export MKL_PATH=${PATH_TO_MKL_LIBS}
      KOKKOS_PATH=${HOME}/kokkos #path to kokkos source
      KOKKOSKERNELS_PATH=${HOME}/kokkos-kernels #path to kokkos source
      KOKKOSKERNELS_SCALARS=double #the scalar types to instantiate
@@ -100,7 +104,6 @@ Variable names for supported architectures and recognized by the `generate_makef
      CXXFLAGS="-O3 -g -mkl" # Pass -mkl as a flag to cxxflags
 
      ${KOKKOSKERNELS_PATH}/scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --with-scalars=${KOKKOSKERNELS_SCALARS} --with-ordinals=${KOKKOSKERNELS_ORDINALS} --with-offsets=${KOKKOSKERNELS_OFFSETS} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX} --with-options=${KOKKOSKERNELS_OPTIONS}  --cxxflags="${CXXFLAGS}" --with-tpls=${KOKKOSKERNELS_ENABLE_TPLS}
-     ```
 
 
 ## CMake build system:
@@ -154,7 +157,7 @@ WARNING: For Trilinos builds with the Cuda backend and complex double enabled wi
 
   ```sh
   export CXX=${TRILINOS_DIR}/packages/kokkos/bin/nvcc_wrapper
-  \# Set the flags below if using packages that require UVM
+  # Set the flags below if using packages that require UVM
   export CUDA_LAUNCH_BLOCKING=1
   export CUDA_MANAGED_FORCE_DEVICE_ALLOC=1
   
@@ -175,7 +178,7 @@ WARNING: For Trilinos builds with the Cuda backend and complex double enabled wi
 
   ```sh
   export OMPI_CXX=${TRILINOS_DIR}/packages/kokkos/bin/nvcc_wrapper
-  \# Set the flags below if using packages that require UVM
+  # Set the flags below if using packages that require UVM
   export CUDA_LAUNCH_BLOCKING=1
   export CUDA_MANAGED_FORCE_DEVICE_ALLOC=1
   
