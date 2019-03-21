@@ -31,7 +31,7 @@ To build KokkosKernels, users should specify paths to Kokkos and KokkosKernels (
 Variable names for supported architectures and recognized by the `generate_makefile.bash` script can be see found in this list from the [Kokkos wiki](https://github.com/kokkos/kokkos/wiki/Compiling#table-43-architecture-variables)
 
 
-#### Basic steps for building stand-alone KokkosKernels:
+### Basic steps for building stand-alone KokkosKernels:
 
   1. Create a build directory and cd there - the path to this directory will be referred to as `KOKKOSKERNELS_BUILD_PATH`
 
@@ -45,9 +45,9 @@ Variable names for supported architectures and recognized by the `generate_makef
      `make install-lib`
 
 
-#### Sample scripts for calling `generate_makefile.bash` with different sets of options:
+### Sample scripts for calling `generate_makefile.bash` with different sets of options:
 
-##### OpenMP backend, g++ compiler, Intel Skylake architecture:
+#### OpenMP backend, g++ compiler, Intel Skylake architecture:
 **script_for_generating_makefile.sh**
 
      KOKKOS_PATH=${HOME}/kokkos #path to kokkos source
@@ -59,7 +59,7 @@ Variable names for supported architectures and recognized by the `generate_makef
      ${KOKKOSKERNELS_PATH}/scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX}
 
 
-##### Cuda and Serial backends, nvcc_wrapper compiler, Power8 and Volta sm_70 architectures, various compilation flags
+#### Cuda and Serial backends, nvcc_wrapper compiler, Power8 and Volta sm_70 architectures, various compilation flags
 **script_for_generating_makefile.sh**
 
      KOKKOS_PATH=${HOME}/kokkos #path to kokkos source
@@ -72,7 +72,7 @@ Variable names for supported architectures and recognized by the `generate_makef
      ${KOKKOSKERNELS_PATH}/scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX} --cxxflags="${CXXFLAGS}"
 
 
-##### Cuda and Serial backends, nvcc_wrapper compiler, Power8 and Volta sm_70 architectures, cuBLAS TPL enabled
+#### Cuda and Serial backends, nvcc_wrapper compiler, Power8 and Volta sm_70 architectures, cuBLAS TPL enabled
 **script_for_generating_makefile.sh**
 
      KOKKOS_PATH=${HOME}/kokkos #path to kokkos source
@@ -85,7 +85,7 @@ Variable names for supported architectures and recognized by the `generate_makef
      ${KOKKOSKERNELS_PATH}/scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX} --with-tpls=${KOKKOSKERNELS_TPLS}
 
 
-##### OpenMP and Serial backends, Intel icpc compiler, Intel KNL architecture, MKL TPL enabled, various other options
+#### OpenMP and Serial backends, Intel icpc compiler, Intel KNL architecture, MKL TPL enabled, various other options
 
 **intel_mkl.sh**
 
@@ -132,14 +132,14 @@ The path to the Trilinos source directory will be referred to as `TRILINOS_DIR` 
      `make install`
   4. The library will be available at `${TRILINOS_INSTALL_PATH}/lib`
 
-#### Samples of various configuration options with CMake
+### Samples of various configuration options with CMake
 
 WARNING: For Trilinos builds with the Cuda backend and complex double enabled with ETI, the cmake option below may need to be set to avoid `Error 127` errors. `CMAKE_CXX_USE_RESPONSE_FILE_FOR_OBJECTS:BOOL=ON`. If this option is not set, a warning will be issued during configuration:
 
 "The CMake option CMAKE_CXX_USE_RESPONSE_FILE_FOR_OBJECTS is either undefined or OFF. Please set CMAKE_CXX_USE_RESPONSE_FILE_FOR_OBJECTS:BOOL=ON when building with CUDA and complex double enabled."
 
 
-##### OpenMP and Serial backends, g++ compiler, Intel Skylake architecture, no MPI
+#### OpenMP and Serial backends, g++ compiler, Intel Skylake architecture, no MPI
 
   ```sh
   cmake \
@@ -153,7 +153,7 @@ WARNING: For Trilinos builds with the Cuda backend and complex double enabled wi
     ${TRILINOS_DIR}    
   ```
 
-##### Cuda and Serial backends, nvcc_wrapper as compiler, Intel Haswell and NVIDIA Pascal sm_60 architectures, no MPI
+#### Cuda and Serial backends, nvcc_wrapper as compiler, Intel Haswell and NVIDIA Pascal sm_60 architectures, no MPI
 
   ```sh
   export CXX=${TRILINOS_DIR}/packages/kokkos/bin/nvcc_wrapper
@@ -174,7 +174,7 @@ WARNING: For Trilinos builds with the Cuda backend and complex double enabled wi
     ${TRILINOS_DIR}    
   ```
 
-##### Cuda and Serial backends, nvcc_wrapper as compiler, Intel Haswell and NVIDIA Pascal sm_60 architectures, MPI via OpenMPI
+#### Cuda and Serial backends, nvcc_wrapper as compiler, Intel Haswell and NVIDIA Pascal sm_60 architectures, MPI via OpenMPI
 
   ```sh
   export OMPI_CXX=${TRILINOS_DIR}/packages/kokkos/bin/nvcc_wrapper
