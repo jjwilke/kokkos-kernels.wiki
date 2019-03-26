@@ -20,7 +20,7 @@ This Section documents the public user interface of KokkosKernels.
 * ### **[[SPARSE-3|SPARSE#sparse-3-kernels]]** 
   SPARSE-3 type matrix - matrix operations.
 * ### **[[SPARSE-Extras|SPARSE#sparse-extra-kernels]]** 
-  Block structured SPARSE like operations. 
+  Functions in this category are extra SPARSE type functions. 
 
 ## **[[GRAPH|GRAPH]]**
 * ### **[[GraphColoring D1|GRAPH#distance-1-graph-coloring]]** 

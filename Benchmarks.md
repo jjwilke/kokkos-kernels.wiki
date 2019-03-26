@@ -2,6 +2,8 @@ The features benchmarked for performance tracking are tested on multiple platfor
 
 You should use the latest version of Kokkos and Kokkos-Kernels to run benchmarks and ideally use the `master` branch but if you are looking for the very latest updates, you can also attempt the `develop` branch.
 
+# Instructions
+
 In these instructions, the assumption is that the benchmarks will be setup in `$HOME/kokkoskernels_benchmark`.
 
 ## 1. Get Kokkos
