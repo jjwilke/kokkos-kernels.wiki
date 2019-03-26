@@ -10,7 +10,7 @@ Computes for each value of `x(i)` or `x(i,j)` the absolute value, and assigns it
 
 ```c++
 template<class OutputVector, class InputVector>
-void abs (const OutputVector& R, const InputVector& X);
+void abs (const OutputVector& Y, const InputVector& X);
 ```
 ### Parameters:
 
@@ -19,10 +19,11 @@ void abs (const OutputVector& R, const InputVector& X);
 
 ### Requirements:
 
-  * `OutputVector::non_const_value_type == InputVector::non_const_value_type`
-  * `R.rank == X.rank`
-  * `R.extent(0) == X.extent(0)`
-  * `R.extent(1) == X.extent(1)`
+  * `OutputVector::value_type == OutputVector::non_const_value_type`
+  * `Y.rank == X.rank`
+  * `Y.rank == 1` or `Y.rank == 2`
+  * `Y.extent(0) == X.extent(0)`
+  * `Y.extent(1) == X.extent(1)`
 
 ## Example
 

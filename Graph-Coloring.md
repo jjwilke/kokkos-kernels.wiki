@@ -1,3 +1,5 @@
+# Graph Coloring
+
 The `graph_color_symbolic` function resides in the `KokkosGraph::Experimental` namespace. A kernel handle is used to set options such as execution space, memory space, team size, and which algorithm implementation is used.
 
 
@@ -5,8 +7,8 @@ Header File: `KokkosGraph_graph_color.hpp`
 
 Usage: 
 
-```
-graph_color (
+```c++
+KokkosGraph::Experimental::graph_color (
     KernelHandle *handle,
     typename KernelHandle::nnz_lno_t num_rows,
     typename KernelHandle::nnz_lno_t num_cols,
@@ -15,9 +17,11 @@ graph_color (
     bool is_symmetric = true)
 ```
 
-Requires: `row_map` and `entries` are a compressed sprase row matrix data structure and the passed matrix is symmetric. (<https://en.wikipedia.org/wiki/Sparse_matrix#Compressed_sparse_row_(CSR,_CRS_or_Yale_format)>)
+### Requirements: 
 
-Creates a coloring returned by `handle->get_graph_coloring_handle()->get_vertex_colors();`
+  * `row_map` and `entries` are a compressed sprase row matrix data structure and the passed matrix is symmetric. (<https://en.wikipedia.org/wiki/Sparse_matrix#Compressed_sparse_row_(CSR,_CRS_or_Yale_format)>)
+
+  * Creates a coloring returned by `handle->get_graph_coloring_handle()->get_vertex_colors();`
 
 
 ### Coloring Algorithms:
@@ -35,4 +39,3 @@ Creates a coloring returned by `handle->get_graph_coloring_handle()->get_vertex_
 
 <https://github.com/kokkos/kokkos-kernels/blob/master/unit_test/graph/Test_Graph_graph_color.hpp>
 
-## Distance-2 Graph Coloring

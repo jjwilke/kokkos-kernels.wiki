@@ -1,18 +1,26 @@
 # **[[Home|Home]]:**
-## **[[BLAS|BLAS]]**
-* ### **[[BLAS-1|BLAS#blas-1-kernels]]**
-* ### **[[BLAS-2|BLAS#blas-2-kernels]]**
-* ### **[[BLAS-3|BLAS#blas-3-kernels]]**
-* ### **[[cuBLAS Support|BLAS#TPLcuBLAS]]**
-## **[[Batched BLAS and LAPACK|Batched-BLAS-and-LAPACK]]**
-## **[[SPARSE|SPARSE]]**
-## **[[GRAPH|GRAPH]]**
-* ## **[[Graph Coloring]]**
-
-# **[[Build, Install, and Test]]**
-* ### [[Configuring and Building Kokkos Kernels]]
+# **[[Using KokkosKernels|UsingKokkosKernels]]**
+* ## **[[Compiling|Compiling]]**
+* ## **[[Installing|Installation]]**
+* ## **[[Integration|Integration]]**
+# **[[API Reference|APIReference]]**
+* ## **[[BLAS|BLAS]]**
+  * ### **[[BLAS-1|BLAS#blas-1-kernels]]**
+  * ### **[[BLAS-2|BLAS#blas-2-kernels]]**
+  * ### **[[BLAS-3|BLAS#blas-3-kernels]]**
+  * ### **[[cuBLAS Support|BLAS#TPLcuBLAS]]**
+* ## **[[Batched BLAS and LAPACK|Batched-BLAS-and-LAPACK]]**
+* ## **[[SPARSE|SPARSE]]**
+  * ### **[[SPARSE-1|SPARSE#sparse-1-kernels]]**
+  * ### **[[SPARSE-2|SPARSE#sparse-2-kernels]]**
+  * ### **[[SPARSE-3|SPARSE#sparse-3-kernels]]**
+* ## **[[GRAPH|GRAPH]]**
+  * ### **[[Graph Coloring D1|GRAPH#distance-1-graph-coloring]]**
 
 # **[[Benchmarks|Benchmarks]]**
 * ## **[[BLAS|Benchmarks::BLAS]]**
 * ## **[[SPARSE|Benchmarks::SPARSE]]**
+  * ### **[[SpMV|spmv_becnhmarks]]**
+  * ### **[[SpMV struct|spmv_struct_benchmarks]]**
+  * ### **[[SpGEMM|SpGEMM_Benchmarks]]**
 * ## **[[GRAPH|Benchmarks::GRAPH]]**

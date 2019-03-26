@@ -1,28 +1,66 @@
-Kokkos C++ Performance Portability Programming EcoSystem: Math Kernels -
-Provides BLAS, Sparse BLAS and Graph Kernels 
+# KokkosKernels: Portable Math Kernels for HPC
 
-KokkosKernels implements local computational kernels for linear
-algebra and graph operations, using the Kokkos shared-memory parallel
-programming model.  "Local" means not using MPI, or running within a
-single MPI process without knowing about MPI.  "Computational kernels"
-are coarse-grained operations; they take a lot of work and make sense
-to parallelize inside using Kokkos.  KokkosKernels can be the building
-block of a parallel linear algebra library like Tpetra that uses MPI
-and threads for parallelism, or it can be used stand-alone in your
-application.
+KokkosKernels provides math kernels for dense and sparse linear algebra as well 
+as graph computations. It has multiple aims:
+* Provide a portable Kokkos bases interface to BLAS, Sparse and Graph kernels 
+  for all major HPC platforms.
+* Provide generic implementations of Kernels working with various scalar types 
+  and data layouts, going beyond standard types supported by vendor libraries. 
+* Provide access to major vendor optimized math libraries.
+* Provide improved performance for kernels where vendor libraries were historically 
+  lacking. 
 
-Computational kernels in this subpackage include the following:
+KokkosKernels is also part of **[[Trilinos|https://github.com/trilinos/trilinos]]**, which comes
+with the latest release (current master branch of KokkosKernels).
 
-  - (Multi)vector dot products, norms, and updates (AXPY-like
-    operations that add vectors together entry-wise)
-  - Sparse matrix-vector multiply and other sparse matrix / dense
-    vector kernels
-  - Sparse matrix-matrix multiply
-  - Graph coloring
-  - Gauss-Seidel with coloring (generalization of red-black)
-  - Other linear algebra and graph operations
+This Wiki documents the available functionality, how to integrate KokkosKernels into 
+your project, and some performance results on some of the major HPC platforms.
 
-KokkosKernels is licensed under standard 3-clause BSD terms of use.  For
-specifics, please refer to the LICENSE file contained in the
-repository or distribution.
+```
+Note: The Wiki is a work in progress. 
+      Some of the content is not yet available (red links).
+```
+## **[[Using KokkosKernels|UsingKokkosKernels]]**
 
+This section explains how to compile and install KokkosKernels, and possible
+ways of integrating it into your project. 
+
+## **[[API Reference|APIReference]]**
+
+This is the place to go for a fast lookup of syntax. Developers who are familiar
+with common math libraries such as BLAS, MKL or CuBLAS / CuSparse will find all
+they need to start using KokkosKernels
+
+## **[[Benchmarks|Benchmarks]]**
+
+Find benchmarks of a range of capabilities from KokkosKernels, including comparison
+to canonical math libraries on various hardware platforms. 
+
+# [The Kokkos Eco-System](https://github.com/kokkos)
+
+The KokkosKernels library is not the only resource available. In addition to the 
+Kokkos Programming model there are a number of auxiliary projects which could be
+useful to developers.
+
+## [Kokkos](https://github.com/kokkos/kokkos)
+
+Kokkos - the Core library implements a programming model in C++ for writing performance portable
+applications targeting all major HPC platforms.
+
+## [Kokkos-Tools](https://github.com/kokkos/kokkos-tools)
+
+Kokkos Tools provide profiling and debugging capabilities which access built-in 
+instrumentation of Kokkos. They make it significantly easier to understand what is 
+going on in a large Kokkos application and thus help you to find errors and performance
+issues. 
+
+## [Kokkos-Tutorials](https://github.com/kokkos/kokkos-tutorials)
+
+This project has extensive Tutorials for Kokkos including hands-on exercises.
+New Kokkos developers, even with little to no previous parallel programming experience
+will be taken through the basics of using Kokkos to parallelize applications.
+There is also a tutorial available for learning the basics of profiling. 
+
+KokkosKernels is licensed under standard 3-clause BSD terms of use. For specifics, please refer to the LICENSE file contained in the repository or distribution. 
+
+SAND Number SAND2019-3387 W

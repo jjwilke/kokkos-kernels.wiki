@@ -1,0 +1,29 @@
+# SPARSE 1 Kernels
+
+No level 1 kernels have been implemented so far.
+
+# SPARSE 2 Kernels
+
+Functions in this category are the equivalent of standard SPARSE-2 type functions.
+
+## Functions: 
+* [[spmv|SPARSE-2::spmv]] Matrix Vector Multiplication
+* [[trsv|SPARSE-2::trsv]] Triangular Solve for `A*x=b`
+
+# SPARSE 3 Kernels
+
+Functions in this category are the equivalent of standard SPARSE-3 type functions.
+
+## Functions: 
+* [[spadd|SPARSE-3::spadd]] Matrix Matrix Addition - symbolic and numeric phases
+* [[spgemm|SPARSE-3::spgemm]] Matrix Matrix Multiplication - symbolic and numeric phases
+
+
+# SPARSE Extra Kernels
+
+Functions in this category are extra SPARSE type functions.
+
+## Functions: 
+* [[gauss_seidel|SPARSE-2::gauss_seidel]] Iterative method to solve `A*x=b`
+
+
