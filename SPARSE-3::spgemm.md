@@ -112,8 +112,8 @@ spgemm_numeric
 int main(int argc, char* argv[]) {
    Kokkos::initialize();
 
-   typedef scalar_t double;
-   typedef lno_t int;
+   typedef double scalar_t;
+   typedef int lno_t;
    typedef Kokkos::DefaultExecutionSpace Device;
 
    typedef typename KokkosSparse::CrsMatrix<scalar_t, lno_t, Device> crsMat_t;
