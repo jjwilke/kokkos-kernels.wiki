@@ -156,7 +156,7 @@ int main(int argc, char* argv[]) {
    scalar_view_t valuesC;
 
 
-   KokkosSparse::spgemm_symbolic (
+   KokkosSparse::Experimental::spgemm_symbolic (
       &kh,
       num_rows_1,
       num_rows_2,
@@ -176,7 +176,7 @@ int main(int argc, char* argv[]) {
      valuesC = scalar_view_t (Kokkos::ViewAllocateWithoutInitializing("valuesC"), c_nnz_size);
    }
 
-   KokkosSparse::spgemm_numeric(
+   KokkosSparse::Experimental::spgemm_numeric(
       &kh,
       num_rows_1,
       num_rows_2,
