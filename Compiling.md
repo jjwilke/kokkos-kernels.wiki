@@ -72,7 +72,7 @@ Variable names for supported architectures and recognized by the `generate_makef
      ${KOKKOSKERNELS_PATH}/scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX} --cxxflags="${CXXFLAGS}"
 
 
-#### Cuda and Serial backends, nvcc_wrapper compiler, Power8 and Volta sm_70 architectures, cuBLAS TPL enabled
+#### Cuda and Serial backends, nvcc_wrapper compiler, Power8 and Volta sm_70 architectures, cuSPARSE TPL enabled
 **script_for_generating_makefile.sh**
 
      KOKKOS_PATH=${HOME}/kokkos #path to kokkos source
