@@ -14,14 +14,16 @@ git clone git@github.com:kokkos/kokkos.git
 cd $HOME/kokkoskernels_spgemm_benchmark
 git clone git@github.com:kokkos/kokkos-kernels.git
 ```
+Update: As of 03/07/2018, these functionalities are in the master branch. No need to 
+check out the develop branch. 
 
-Currently KokkosKernels-spgemm updates are not on the master branch yet (12/20/2017). 
-Checkout the develop branch.
+~Currently KokkosKernels-spgemm updates are not on the master branch yet (12/20/2017). Checkout the develop branch.~
 
 ```
 cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels
-git checkout develop
+git checkout master #git checkout develop #outdated as of 03/07/2018.
 ```
+
 
 ### 3. Update the compileKokkosKernels.sh located at example/buildlib.
 ```
@@ -50,7 +52,7 @@ KOKKOSKERNELS_TPLS=mkl #if you want to be able to run mkl functionalities as wel
 Set the compiler. If you use mkl, export the mkl path. 
 ```
 module load intel/compilers/18.0.128
-export MKL_PATH=/home/projects/x86-64-knl/intel/beta/pstudio/2018-B1/compilers_and_libraries_2018.0.061/linux/mkl/
+export MKL_PATH=/home/projects/x86-64-knl/intel/...../linux/mkl/
 ```
 
 ### 4. Compile KokkosKernels.
@@ -317,8 +319,8 @@ Actual DOUBLE MKL SPMM Time:1.51806
 mm_time:3.40202 symbolic_time:1.81891 numeric_time:1.58311
 ```
 ##### Running 2 Phase MKL with sort option 7 (No sorting). Best Time: 3.89 seconds.
-There are some pre-and post processing because of the methods working on 1-base. 
-The symbolic time is printed at "Actual MKL2 Symbolic Time" and numeric time is printed "Actual MKL2 Numeric Time", which are the times surrounding mkl spgemm calls.
+There are some pre-and post processing because of the methods working on 1-base (Fortran Style). 
+The symbolic time is printed at "Actual MKL2 Symbolic Time" and numeric time is printed "Actual MKL2 Numeric Time", which are the times surrounding mkl spgemm calls excluding the pre/post processing.
 
 
 ```

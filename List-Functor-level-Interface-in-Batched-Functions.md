@@ -276,3 +276,4 @@ KokkosBatched_Vector_SIMD_Misc.hpp
 KokkosBatched_Vector_SIMD_Relation.hpp
 ```
 
+**SAND2018-14051 W**

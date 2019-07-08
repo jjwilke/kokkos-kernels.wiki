@@ -62,3 +62,5 @@ will be taken through the basics of using Kokkos to parallelize applications.
 There is also a tutorial available for learning the basics of profiling. 
 
 KokkosKernels is licensed under standard 3-clause BSD terms of use. For specifics, please refer to the LICENSE file contained in the repository or distribution. 
+
+SAND Number SAND2019-3387 W

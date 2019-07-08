@@ -15,13 +15,16 @@ cd $HOME/kokkoskernels_spgemm_benchmark
 git clone git@github.com:kokkos/kokkos-kernels.git 
 ```
 
-Currently KokkosKernels-spgemm updates are not on the master branch yet (12/20/2017). 
-Checkout the develop branch.
+Update: As of 03/07/2018, these functionalities are in the master branch. No need to 
+check out the develop branch. 
+
+~Currently KokkosKernels-spgemm updates are not on the master branch yet (12/20/2017). Checkout the develop branch.~
 
 ```
 cd $HOME/kokkoskernels_spgemm_benchmark/kokkos-kernels
-git checkout develop
+git checkout master #git checkout develop #outdated as of 03/07/2018.
 ```
+
 
 ### 3. Update the compileKokkosKernels.sh located at example/buildlib.
 ```
@@ -39,7 +42,7 @@ KOKKOSKERNELS_OFFSETS=int #offset types to instantiate
 KOKKOSKERNELS_PATH=${HOME}/kokkoskernels_spgemm_benchmark/kokkos-kernels #path to kokkos-kernels top directory.
 KOKKOSKERNELS_OPTIONS=eti-only #options for kokkoskernels  
 CXXFLAGS="-Wall -pedantic -Werror -O3 -g -Wshadow -Wsign-compare -Wignored-qualifiers -Wempty-body -Wclobbered -Wuninitialized"
-CXX=g++
+CXX=${KOKKOS_PATH}/bin/nvcc_wrapper #FIX: 02/27/18 from CXX=g++
 KOKKOS_DEVICES=OpenMP,Cuda  #we need both cuda and openmp/serial execution space.
 KOKKOS_ARCHS=Pascal60,Power8
 KOKKOSKERNELS_TPLS="cusparse" ###to enable cusparse 

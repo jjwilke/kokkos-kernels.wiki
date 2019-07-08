@@ -1,3 +1,7 @@
+# Notes
+* Kokkos 2.50 is used for below experiments. The KokkosKernels algorithms described here are released as part of Kokkos Kernels version 2.60. 
+* April 24, 2018: Kokkos::deep_copy has a minor bug in Kokkos 2.60 (https://github.com/kokkos/kokkos/issues/1583). Use Kokkos 2.50 until the next Kokkos release.
+
 # KNL Benchmark
 This benchmark includes comparison of 
 * KokkosKernels methods
@@ -80,7 +84,7 @@ All runtimes correspond to the runtime of "NoReuse" case where both symbolic and
 
 *  [P100 Performance Profile](figures/spgemm_benchmark/p100.pdf): gives the performance profiles of the algorithms for P100 GPUs.
   ![P100 Performance Profile](figures/spgemm_benchmark/p100.png)
-*  [KKSPGEMM Speedup w.r.t. Nsparse](figures/spgemm_benchmark/quantile.pdf): gives the speedup of KKSPGEMM w.r.t. Nsparse. Each bar show the geometric mean of the 10 multiplication that is sorted based on FLOPs.
+*  [KKSPGEMM Speedup w.r.t. Nsparse](figures/spgemm_benchmark/quantile.pdf): gives the speedup of KKSPGEMM w.r.t. Nsparse. Each bar shows the geometric mean of the 10 multiplications that are sorted based on FLOPs.
   ![KKSPGEMM Speedup w.r.t. Nsparse](figures/spgemm_benchmark/quantile.png)
 
 
