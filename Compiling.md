@@ -207,24 +207,33 @@ First generate a makefile and install the kokkos-kernels via the earlier instruc
 
 To run the unit tests, enter the `unit_test` directory of your build directory and build the tests:
 
-`cd $KOKKOSKERNELS_BUILD_PATH/build/unit_test`
-`make -j`
+```
+cd $KOKKOSKERNELS_BUILD_PATH/build/unit_test
+make -j
+```
 
 Note: It is assumed the kokkos-kernels library was installed already:
-`cd $KOKKOSKERNELS_BUILD_PATH/build`
-`make install-lib -j`
+
+```
+cd $KOKKOSKERNELS_BUILD_PATH/build
+make install-lib -j
+```
 
 Run the executable for one of the enabled backends based on your configuration, for example if OpenMP is enabled:
+
 `./KokkosKernels_UnitTest_OpenMP`
 
 To run a specific test in the executable use the `--gtest_filter` flag:
+
 `./KokkosKernels_UnitTest_OpenMP --gtest_filter=openmp.dot_double`
 
 ### Performance tests
 
 To run the performance tests, enter the `perf_test` directory of your build directory and build the tests:
 
-`cd $KOKKOSKERNELS_BUILD_PATH/build/perf_test`
-`make -j`
+```
+cd $KOKKOSKERNELS_BUILD_PATH/build/perf_test
+make -j
+```
 
 Run the desired test without arguments to see command-line arguments that are required and optional
