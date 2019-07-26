@@ -15,4 +15,4 @@ This page gathers instructions and references to conduct performance tests of th
 
 ### P100
 
-### V100?
+### V100
