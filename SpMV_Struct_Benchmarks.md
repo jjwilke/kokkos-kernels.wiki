@@ -1,7 +1,7 @@
 # Structured SpMV algorithms performance
 This page gathers instructions and references to conduct performance tests of the spmv_struct algorithms in Kokkos-Kernels.
 
-## OpenMP performance
+## CPU performance
 
 ### KNL
 
@@ -9,7 +9,7 @@ This page gathers instructions and references to conduct performance tests of th
 
 ### Power 8
 
-## Cuda performance
+## GPU performance
 
 ### K80
 
