@@ -11,7 +11,7 @@ The graph coloring handle is extending the KokkosKernels handle to provide optio
 
 Distance 1 coloring algorithms will ensure that each node and its neighbors have different colors.
 
-* [[Graph Coloring|Graph-Coloring]] Element wise absolute value. `y[i] = |x[i]|`
+* [[Graph Coloring|Graph-Coloring]]
 
 # Distance 2 graph coloring
 

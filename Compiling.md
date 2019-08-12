@@ -72,7 +72,7 @@ Variable names for supported architectures and recognized by the `generate_makef
      ${KOKKOSKERNELS_PATH}/scripts/generate_makefile.bash --kokkoskernels-path=${KOKKOSKERNELS_PATH} --kokkos-path=${KOKKOS_PATH} --with-devices=${KOKKOS_DEVICES} --arch=${KOKKOS_ARCHS} --compiler=${CXX} --cxxflags="${CXXFLAGS}"
 
 
-#### Cuda and Serial backends, nvcc_wrapper compiler, Power8 and Volta sm_70 architectures, cuBLAS TPL enabled
+#### Cuda and Serial backends, nvcc_wrapper compiler, Power8 and Volta sm_70 architectures, cuSPARSE TPL enabled
 **script_for_generating_makefile.sh**
 
      KOKKOS_PATH=${HOME}/kokkos #path to kokkos source
@@ -199,3 +199,41 @@ WARNING: For Trilinos builds with the Cuda backend and complex double enabled wi
   ```
 
 
+## Running tests:
+
+First generate a makefile and install the kokkos-kernels via the earlier instructions on this wiki page.
+
+### Unit tests
+
+To run the unit tests, enter the `unit_test` directory of your build directory and build the tests:
+
+```
+cd $KOKKOSKERNELS_BUILD_PATH/build/unit_test
+make -j
+```
+
+Note: It is assumed the kokkos-kernels library was installed already:
+
+```
+cd $KOKKOSKERNELS_BUILD_PATH/build
+make install-lib -j
+```
+
+Run the executable for one of the enabled backends based on your configuration, for example if OpenMP is enabled:
+
+`./KokkosKernels_UnitTest_OpenMP`
+
+To run a specific test in the executable use the `--gtest_filter` flag:
+
+`./KokkosKernels_UnitTest_OpenMP --gtest_filter=openmp.dot_double`
+
+### Performance tests
+
+To run the performance tests, enter the `perf_test` directory of your build directory and build the tests:
+
+```
+cd $KOKKOSKERNELS_BUILD_PATH/build/perf_test
+make -j
+```
+
+Run the desired test without arguments to see command-line arguments that are required and optional

@@ -36,6 +36,8 @@ they need to start using KokkosKernels
 Find benchmarks of a range of capabilities from KokkosKernels, including comparison
 to canonical math libraries on various hardware platforms. 
 
+----
+
 # [The Kokkos Eco-System](https://github.com/kokkos)
 
 The KokkosKernels library is not the only resource available. In addition to the 
@@ -63,4 +65,21 @@ There is also a tutorial available for learning the basics of profiling.
 
 KokkosKernels is licensed under standard 3-clause BSD terms of use. For specifics, please refer to the LICENSE file contained in the repository or distribution. 
 
+----
+
+# New Developers
+
+## Compiling and Testing KokkosKernels
+
+See instructions on the **[[Compiling|Compiling]]** page.
+
+## Scripted Testing
+
+See instructions on the **[[test_all_sandia script|TestAllSandia]]** page.
+
+## Pull Request (PR) Submission
+
+See instruction on the **[[Pull request instructions|PullRequest]]** page.
+
+SAND Number SAND2019-9491 W
 SAND Number SAND2019-3387 W
