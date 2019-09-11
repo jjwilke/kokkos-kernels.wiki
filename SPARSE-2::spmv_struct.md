@@ -23,6 +23,8 @@ spmv_struct(const char mode[],
 ### Parameters:
 
   * InputMode: "N" for no transpose, "T" for transpose, or "C" for conjugate transpose.
+  * InputStencilType: "1" for first order finite difference stencil, "2" for first order finite element stencil
+  * InputStructure: A `Kokkos::View` of size `n` where n is the number of dimensions in the mesh, each entry of the view store the number of node in that direction
   * InputScalarType: Scalar multiplier for InputMatrix
   * InputMatrix: A `KokkosSparse::CrsMatrix`
   * InputVector: A rank-1 or rank-2 `Kokkos::View` with non-const data type.
