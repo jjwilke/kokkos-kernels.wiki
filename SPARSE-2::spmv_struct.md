@@ -1,1 +1,3 @@
-# Example code
+# KokkosSparse::Experimental::spmv_struct()
+
+## Example code
