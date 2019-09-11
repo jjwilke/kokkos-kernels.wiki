@@ -51,7 +51,9 @@ int main(int argc, char* argv[]) {
 
    int N = atoi(argv[1]);
 
-   Kokkos::View<double**> A("A",N,N);
+   using matrix_type = KokkosSparse::CrsMatrix<Scalar,int,Kokkos::DefaultExecutionSpace,void,int>;
+
+   matrix_type A("A",N,N) = Test::generate_structured_matrix3D<matrix_type>(discrectization_stencil, mat_structure);
    Kokkos::View<double*> x("X",N);
    Kokkos::View<double*> y("Y",N);
    Kokkos::deep_copy(A,1.0);
