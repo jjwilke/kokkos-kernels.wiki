@@ -41,3 +41,26 @@ spmv_struct(const char mode[],
   * `y.extent(1) == x.extent(1)`
 
 ## Example code
+
+```c++
+#include<Kokkos_Core.hpp>
+#include<KokkosSparse_spmv.hpp>
+
+int main(int argc, char* argv[]) {
+   Kokkos::initialize();
+
+   int N = atoi(argv[1]);
+
+   Kokkos::View<double**> A("A",N,N);
+   Kokkos::View<double*> x("X",N);
+   Kokkos::View<double*> y("Y",N);
+   Kokkos::deep_copy(A,1.0);
+   Kokkos::deep_copy(x,-1.0);
+   double alpha = 1.0;
+   double beta  = 1.0;
+
+   KokkosSparse::spmv("N", alpha, input_mat, x, beta, y);
+
+   Kokkos::finalize();
+}
+```
