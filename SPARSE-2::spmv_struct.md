@@ -31,4 +31,13 @@ spmv_struct(const char mode[],
   * InputScalarType Scalar multiplier for InputVector
   * Input/OutputVector: A rank-1 or rank-2 `Kokkos::View` with non-const data type.
 
+### Requirements:
+
+  * `OutputVector::value_type == OutputVector::non_const_value_type`
+  * `A.rank == 2`
+  * `y.rank == x.rank`
+  * `y.rank == 1` or `y.rank == 2`
+  * `y.extent(0) == x.extent(0)`
+  * `y.extent(1) == x.extent(1)`
+
 ## Example code
