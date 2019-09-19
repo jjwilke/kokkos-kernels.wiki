@@ -59,9 +59,9 @@ int main(int argc, char* argv[]) {
    Kokkos::deep_copy(A,1.0);
    Kokkos::deep_copy(x,-1.0);
    double alpha = 1.0;
-   double beta  = 1.0;
+   double beta  = 1.5;
 
-   KokkosSparse::spmv("N", alpha, input_mat, x, beta, y);
+   KokkosSparse::spmv_struct("N", alpha, input_mat, x, beta, y);
 
    Kokkos::finalize();
 }
