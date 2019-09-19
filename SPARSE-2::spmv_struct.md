@@ -58,10 +58,12 @@ int main(int argc, char* argv[]) {
    Kokkos::View<double*> y("Y",N);
    Kokkos::deep_copy(A,1.0);
    Kokkos::deep_copy(x,-1.0);
-   double alpha = 1.0;
-   double beta  = 1.5;
+   const double alpha = 1.0;
+   const double beta  = 1.5;
 
-   KokkosSparse::spmv_struct("N", alpha, input_mat, x, beta, y);
+   const int stencil_type = 1;
+
+   KokkosSparse::Experimental::spmv_struct("N", stencil_type, structure , alpha, input_mat, x, beta, y);
 
    Kokkos::finalize();
 }
