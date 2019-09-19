@@ -64,7 +64,7 @@ int main(int argc, char* argv[]) {
    const int stencil_type = 1;
 
    KokkosSparse::Experimental::spmv_struct("N", stencil_type, structure,
-                                           alpha, input_mat, x, beta, y);
+                                           alpha, A, x, beta, y);
 
    Kokkos::finalize();
 }
