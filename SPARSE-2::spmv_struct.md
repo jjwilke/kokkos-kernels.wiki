@@ -53,7 +53,7 @@ int main(int argc, char* argv[]) {
 
    using matrix_type = KokkosSparse::CrsMatrix<Scalar,int,Kokkos::DefaultExecutionSpace,void,int>;
 
-   matrix_type A("A",N,N) = Test::generate_structured_matrix3D<matrix_type>(discrectization_stencil, mat_structure);
+   matrix_type A("A",N,N) = build_matrix();  // Some rountine that generates a valid structured crs matrix
    Kokkos::View<double*> x("X",N);
    Kokkos::View<double*> y("Y",N);
    Kokkos::deep_copy(A,1.0);
