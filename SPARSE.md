@@ -7,7 +7,7 @@ No level 1 kernels have been implemented so far.
 Functions in this category are the equivalent of standard SPARSE-2 type functions.
 
 ## Functions: 
-* [[spmv|SPARSE-2::spmv]] Matrix Vector Multiplication
+* [[spmv|SPARSE-2::spmv]] Matrix Vector Multiplication `y=beta*y+alpha*A*x`
 * [[trsv|SPARSE-2::trsv]] Triangular Solve for `A*x=b`
 
 # SPARSE 3 Kernels
