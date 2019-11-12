@@ -55,7 +55,7 @@ int main(int argc, char* argv[]) {
    int M = atoi(argv[1]);
    int N = atoi(argv[2]);
 
-   Kokkos::View<double**> A("X",M,N);
+   Kokkos::View<double**> A("A",M,N);
    Kokkos::View<double*> x("X",N);
    Kokkos::View<double*> y("Y",N);
    
