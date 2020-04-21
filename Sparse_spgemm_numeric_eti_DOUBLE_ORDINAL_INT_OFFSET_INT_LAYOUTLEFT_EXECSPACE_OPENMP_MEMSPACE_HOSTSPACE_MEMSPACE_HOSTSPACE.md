@@ -1,0 +1,1 @@
+![SPGEMM_NUMERIC](https://raw.githubusercontent.com/wiki/jjwilke/kokkos-kernels/images/Sparse_spgemm_numeric_eti_DOUBLE_ORDINAL_INT_OFFSET_INT_LAYOUTLEFT_EXECSPACE_OPENMP_MEMSPACE_HOSTSPACE_MEMSPACE_HOSTSPACE.svg)

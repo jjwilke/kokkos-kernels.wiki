@@ -1,0 +1,1 @@
+![SPMV_MV](https://raw.githubusercontent.com/wiki/jjwilke/kokkos-kernels/images/Sparse_spmv_mv_eti_DOUBLE_ORDINAL_INT_OFFSET_INT_LAYOUTLEFT_EXECSPACE_OPENMP_MEMSPACE_HOSTSPACE.svg)

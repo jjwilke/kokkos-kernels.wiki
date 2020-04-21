@@ -1,0 +1,1 @@
+![Axpby](https://raw.githubusercontent.com/wiki/jjwilke/kokkos-kernels/images/Blas1_axpby_eti_DOUBLE_LAYOUTLEFT_EXECSPACE_OPENMP_MEMSPACE_HOSTSPACE.svg)

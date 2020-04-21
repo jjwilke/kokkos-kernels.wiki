@@ -1,0 +1,1 @@
+![KokkosKernelsHandle](https://raw.githubusercontent.com/wiki/jjwilke/kokkos-kernels/images/Sparse_gauss_seidel_symbolic_eti_DOUBLE_ORDINAL_INT_OFFSET_SIZE_T_LAYOUTLEFT_EXECSPACE_OPENMP_MEMSPACE_HOSTSPACE_MEMSPACE_HOSTSPACE.svg)
