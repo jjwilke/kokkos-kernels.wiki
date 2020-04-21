@@ -1,1 +1,1 @@
-[DotSpecialAccumulator](![Dot](https://raw.githubusercontent.com/wiki/jjwilke/kokkos-kernels/images/Blas1_dot_eti_DOUBLE_LAYOUTLEFT_EXECSPACE_OPENMP_MEMSPACE_HOSTSPACE.svg "DotSpecialAccumulator FlowGraph")
+![DotSpecialAccumulator](https://raw.githubusercontent.com/wiki/jjwilke/kokkos-kernels/images/Blas1_dot_eti_DOUBLE_LAYOUTLEFT_EXECSPACE_OPENMP_MEMSPACE_HOSTSPACE.svg)
