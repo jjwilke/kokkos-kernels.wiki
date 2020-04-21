@@ -9,9 +9,9 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 567.1198)">
 <title>%3</title>
 <polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-567.1198 791.7264,-567.1198 791.7264,4 -4,4"/>
-<!-- node4545669832 -->
+<!-- node4449131208 -->
 <g id="node1" class="node">
-<title>node4545669832</title>
+<title>node4449131208</title>
 <g id="a_node1"><a xlink:title="&lt;RMV=class Kokkos::View&lt;double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;,&#10;XMV=class Kokkos::View&lt;const double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;,&#10;rank=2,&#10;tpl_spec_avail=0,&#10;eti_spec_avail=1&gt;&#10;">
 <polygon fill="#add8e6" stroke="#000000" points="484.2264,-563.1198 259.2264,-563.1198 259.2264,-510.1198 484.2264,-510.1198 484.2264,-563.1198"/>
 <text text-anchor="middle" x="371.7264" y="-547.9198" font-family="Times,serif" font-size="14.00" fill="#000000">Abs&lt;...&gt;</text>
@@ -20,38 +20,38 @@
 </a>
 </g>
 </g>
-<!-- node4546495528 -->
+<!-- node4449956904 -->
 <g id="node2" class="node">
-<title>node4546495528</title>
+<title>node4449956904</title>
 <polygon fill="#add8e6" stroke="#000000" points="476.7264,-474.1198 266.7264,-474.1198 266.7264,-421.1198 476.7264,-421.1198 476.7264,-474.1198"/>
 <text text-anchor="middle" x="371.7264" y="-458.9198" font-family="Times,serif" font-size="14.00" fill="#000000">Abs::abs&lt;...&gt;(...)</text>
 <text text-anchor="middle" x="371.7264" y="-443.9198" font-family="Times,serif" font-size="14.00" fill="#000000">KokkosBlas1_abs_spec.hpp:160:3</text>
 <text text-anchor="middle" x="371.7264" y="-428.9198" font-family="Times,serif" font-size="14.00" fill="#000000">CXXMethod</text>
 </g>
-<!-- node4545669832&#45;&gt;node4546495528 -->
+<!-- node4449131208&#45;&gt;node4449956904 -->
 <g id="edge1" class="edge">
-<title>node4545669832&#45;&gt;node4546495528</title>
+<title>node4449131208&#45;&gt;node4449956904</title>
 <path fill="none" stroke="#000000" d="M371.7264,-509.9169C371.7264,-501.9086 371.7264,-492.9795 371.7264,-484.4397"/>
 <polygon fill="#000000" stroke="#000000" points="375.2265,-484.3039 371.7264,-474.3039 368.2265,-484.304 375.2265,-484.3039"/>
 </g>
-<!-- node4546867408 -->
+<!-- node4450328784 -->
 <g id="node5" class="node">
-<title>node4546867408</title>
+<title>node4450328784</title>
 <ellipse fill="#ff0000" stroke="#000000" cx="371.7264" cy="-337.0366" rx="274.2149" ry="48.1667"/>
 <text text-anchor="middle" x="371.7264" y="-355.8366" font-family="Times,serif" font-size="14.00" fill="#ffffff">if(numRows &lt; static_cast&lt;size_type&gt; (INT_MAX) &amp;&amp;</text>
 <text text-anchor="middle" x="371.7264" y="-340.8366" font-family="Times,serif" font-size="14.00" fill="#ffffff"> &#160;&#160;&#160;&#160;&#160;&#160;&#160;numRows * numCols &lt; static_cast&lt;size_type&gt; (INT_MAX))</text>
 <text text-anchor="middle" x="371.7264" y="-325.8366" font-family="Times,serif" font-size="14.00" fill="#ffffff">KokkosBlas1_abs_spec.hpp:181:5</text>
 <text text-anchor="middle" x="371.7264" y="-310.8366" font-family="Times,serif" font-size="14.00" fill="#ffffff">IfStmt</text>
 </g>
-<!-- node4546495528&#45;&gt;node4546867408 -->
+<!-- node4449956904&#45;&gt;node4450328784 -->
 <g id="edge2" class="edge">
-<title>node4546495528&#45;&gt;node4546867408</title>
+<title>node4449956904&#45;&gt;node4450328784</title>
 <path fill="none" stroke="#000000" d="M371.7264,-420.8507C371.7264,-413.0484 371.7264,-404.2026 371.7264,-395.2543"/>
 <polygon fill="#000000" stroke="#000000" points="375.2265,-395.158 371.7264,-385.158 368.2265,-395.1581 375.2265,-395.158"/>
 </g>
-<!-- node4546864936 -->
+<!-- node4450326312 -->
 <g id="node3" class="node">
-<title>node4546864936</title>
+<title>node4450326312</title>
 <g id="a_node3"><a xlink:title="&lt;RMV=class Kokkos::View&lt;double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;,&#10;XMV=class Kokkos::View&lt;const double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;,&#10;SizeType=int&gt;&#10;">
 <polygon fill="#add8e6" stroke="#000000" points="363.2264,-252.9533 152.2264,-252.9533 152.2264,-199.9533 363.2264,-199.9533 363.2264,-252.9533"/>
 <text text-anchor="middle" x="257.7264" y="-237.7533" font-family="Times,serif" font-size="14.00" fill="#000000">MV_Abs_Generic&lt;...&gt;(...)</text>
@@ -60,23 +60,23 @@
 </a>
 </g>
 </g>
-<!-- node4552104936 -->
+<!-- node4455566312 -->
 <g id="node8" class="node">
-<title>node4552104936</title>
+<title>node4455566312</title>
 <ellipse fill="#ff0000" stroke="#000000" cx="181.7264" cy="-126.4767" rx="181.9532" ry="37.4533"/>
 <text text-anchor="middle" x="181.7264" y="-137.7767" font-family="Times,serif" font-size="14.00" fill="#ffffff">if((void*) (R.data()) == (void*) (X.data()))</text>
 <text text-anchor="middle" x="181.7264" y="-122.7767" font-family="Times,serif" font-size="14.00" fill="#ffffff">KokkosBlas1_abs_impl.hpp:201:3</text>
 <text text-anchor="middle" x="181.7264" y="-107.7767" font-family="Times,serif" font-size="14.00" fill="#ffffff">IfStmt</text>
 </g>
-<!-- node4546864936&#45;&gt;node4552104936 -->
+<!-- node4450326312&#45;&gt;node4455566312 -->
 <g id="edge4" class="edge">
-<title>node4546864936&#45;&gt;node4552104936</title>
+<title>node4450326312&#45;&gt;node4455566312</title>
 <path fill="none" stroke="#000000" d="M237.5594,-199.9239C230.9631,-191.2466 223.4396,-181.3496 216.0984,-171.6924"/>
 <polygon fill="#000000" stroke="#000000" points="218.8371,-169.5116 209.999,-163.6687 213.2645,-173.7478 218.8371,-169.5116"/>
 </g>
-<!-- node4546866792 -->
+<!-- node4450328168 -->
 <g id="node4" class="node">
-<title>node4546866792</title>
+<title>node4450328168</title>
 <g id="a_node4"><a xlink:title="&lt;RMV=class Kokkos::View&lt;double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;,&#10;XMV=class Kokkos::View&lt;const double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;,&#10;SizeType=long long&gt;&#10;">
 <polygon fill="#add8e6" stroke="#000000" points="630.2264,-252.9533 419.2264,-252.9533 419.2264,-199.9533 630.2264,-199.9533 630.2264,-252.9533"/>
 <text text-anchor="middle" x="524.7264" y="-237.7533" font-family="Times,serif" font-size="14.00" fill="#000000">MV_Abs_Generic&lt;...&gt;(...)</text>
@@ -85,35 +85,35 @@
 </a>
 </g>
 </g>
-<!-- node4552492312 -->
+<!-- node4455953688 -->
 <g id="node11" class="node">
-<title>node4552492312</title>
+<title>node4455953688</title>
 <ellipse fill="#ff0000" stroke="#000000" cx="562.7264" cy="-126.4767" rx="181.9532" ry="37.4533"/>
 <text text-anchor="middle" x="562.7264" y="-137.7767" font-family="Times,serif" font-size="14.00" fill="#ffffff">if((void*) (R.data()) == (void*) (X.data()))</text>
 <text text-anchor="middle" x="562.7264" y="-122.7767" font-family="Times,serif" font-size="14.00" fill="#ffffff">KokkosBlas1_abs_impl.hpp:201:3</text>
 <text text-anchor="middle" x="562.7264" y="-107.7767" font-family="Times,serif" font-size="14.00" fill="#ffffff">IfStmt</text>
 </g>
-<!-- node4546866792&#45;&gt;node4552492312 -->
+<!-- node4450328168&#45;&gt;node4455953688 -->
 <g id="edge8" class="edge">
-<title>node4546866792&#45;&gt;node4552492312</title>
+<title>node4450328168&#45;&gt;node4455953688</title>
 <path fill="none" stroke="#000000" d="M534.81,-199.9239C537.9106,-191.7663 541.4209,-182.5308 544.88,-173.4299"/>
 <polygon fill="#000000" stroke="#000000" points="548.1657,-174.6365 548.447,-164.0454 541.6224,-172.1495 548.1657,-174.6365"/>
 </g>
-<!-- node4546867408&#45;&gt;node4546864936 -->
+<!-- node4450328784&#45;&gt;node4450326312 -->
 <g id="edge3" class="edge">
-<title>node4546867408&#45;&gt;node4546864936</title>
+<title>node4450328784&#45;&gt;node4450326312</title>
 <path fill="none" stroke="#000000" d="M322.7186,-289.4976C312.6236,-279.7051 302.1874,-269.5817 292.7106,-260.3889"/>
 <polygon fill="#000000" stroke="#000000" points="294.9556,-257.6905 285.3408,-253.2401 290.0817,-262.715 294.9556,-257.6905"/>
 </g>
-<!-- node4546867408&#45;&gt;node4546866792 -->
+<!-- node4450328784&#45;&gt;node4450328168 -->
 <g id="edge7" class="edge">
-<title>node4546867408&#45;&gt;node4546866792</title>
+<title>node4450328784&#45;&gt;node4450328168</title>
 <path fill="none" stroke="#000000" d="M436.6122,-290.1393C451.0459,-279.7071 466.0444,-268.8668 479.4873,-259.1506"/>
 <polygon fill="#000000" stroke="#000000" points="481.5831,-261.9544 487.6376,-253.2599 477.4826,-256.2811 481.5831,-261.9544"/>
 </g>
-<!-- node4552062344 -->
+<!-- node4455523720 -->
 <g id="node6" class="node">
-<title>node4552062344</title>
+<title>node4455523720</title>
 <g id="a_node6"><a xlink:title="&lt;ExecPolicy=class Kokkos::RangePolicy&lt;class Kokkos::OpenMP, int&gt;,&#10;FunctorType=struct KokkosBlas::Impl::MV_AbsSelf_Functor&lt;class Kokkos::View&lt;double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;, int&gt;&gt;&#10;">
 <polygon fill="#add8e6" stroke="#000000" points="175.7264,-53 5.7264,-53 5.7264,0 175.7264,0 175.7264,-53"/>
 <text text-anchor="middle" x="90.7264" y="-37.8" font-family="Times,serif" font-size="14.00" fill="#000000">parallel_for&lt;...&gt;(...)</text>
@@ -122,9 +122,9 @@
 </a>
 </g>
 </g>
-<!-- node4552104072 -->
+<!-- node4455565448 -->
 <g id="node7" class="node">
-<title>node4552104072</title>
+<title>node4455565448</title>
 <g id="a_node7"><a xlink:title="&lt;ExecPolicy=class Kokkos::RangePolicy&lt;class Kokkos::OpenMP, int&gt;,&#10;FunctorType=struct KokkosBlas::Impl::MV_Abs_Functor&lt;class Kokkos::View&lt;double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;, class Kokkos::View&lt;const double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;, int&gt;&gt;&#10;">
 <polygon fill="#add8e6" stroke="#000000" points="363.7264,-53 193.7264,-53 193.7264,0 363.7264,0 363.7264,-53"/>
 <text text-anchor="middle" x="278.7264" y="-37.8" font-family="Times,serif" font-size="14.00" fill="#000000">parallel_for&lt;...&gt;(...)</text>
@@ -133,21 +133,21 @@
 </a>
 </g>
 </g>
-<!-- node4552104936&#45;&gt;node4552062344 -->
+<!-- node4455566312&#45;&gt;node4455523720 -->
 <g id="edge5" class="edge">
-<title>node4552104936&#45;&gt;node4552062344</title>
+<title>node4455566312&#45;&gt;node4455523720</title>
 <path fill="none" stroke="#000000" d="M148.0999,-89.5331C139.5562,-80.1465 130.4118,-70.1001 121.9909,-60.8485"/>
 <polygon fill="#000000" stroke="#000000" points="124.4362,-58.3354 115.1165,-53.296 119.2595,-63.0473 124.4362,-58.3354"/>
 </g>
-<!-- node4552104936&#45;&gt;node4552104072 -->
+<!-- node4455566312&#45;&gt;node4455565448 -->
 <g id="edge6" class="edge">
-<title>node4552104936&#45;&gt;node4552104072</title>
+<title>node4455566312&#45;&gt;node4455565448</title>
 <path fill="none" stroke="#000000" d="M217.5701,-89.5331C226.7683,-80.0526 236.6195,-69.8991 245.6697,-60.5712"/>
 <polygon fill="#000000" stroke="#000000" points="248.2768,-62.9104 252.7282,-53.296 243.2528,-58.0359 248.2768,-62.9104"/>
 </g>
-<!-- node4552485048 -->
+<!-- node4455946424 -->
 <g id="node9" class="node">
-<title>node4552485048</title>
+<title>node4455946424</title>
 <g id="a_node9"><a xlink:title="&lt;ExecPolicy=class Kokkos::RangePolicy&lt;class Kokkos::OpenMP, long long&gt;,&#10;FunctorType=struct KokkosBlas::Impl::MV_AbsSelf_Functor&lt;class Kokkos::View&lt;double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;, long long&gt;&gt;&#10;">
 <polygon fill="#add8e6" stroke="#000000" points="599.7264,-53 429.7264,-53 429.7264,0 599.7264,0 599.7264,-53"/>
 <text text-anchor="middle" x="514.7264" y="-37.8" font-family="Times,serif" font-size="14.00" fill="#000000">parallel_for&lt;...&gt;(...)</text>
@@ -156,9 +156,9 @@
 </a>
 </g>
 </g>
-<!-- node4552491448 -->
+<!-- node4455952824 -->
 <g id="node10" class="node">
-<title>node4552491448</title>
+<title>node4455952824</title>
 <g id="a_node10"><a xlink:title="&lt;ExecPolicy=class Kokkos::RangePolicy&lt;class Kokkos::OpenMP, long long&gt;,&#10;FunctorType=struct KokkosBlas::Impl::MV_Abs_Functor&lt;class Kokkos::View&lt;double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;, class Kokkos::View&lt;const double **, struct Kokkos::LayoutLeft, struct Kokkos::Device&lt;class Kokkos::OpenMP, class Kokkos::HostSpace&gt;, struct Kokkos::MemoryTraits&lt;1&gt; &gt;, long long&gt;&gt;&#10;">
 <polygon fill="#add8e6" stroke="#000000" points="787.7264,-53 617.7264,-53 617.7264,0 787.7264,0 787.7264,-53"/>
 <text text-anchor="middle" x="702.7264" y="-37.8" font-family="Times,serif" font-size="14.00" fill="#000000">parallel_for&lt;...&gt;(...)</text>
@@ -167,15 +167,15 @@
 </a>
 </g>
 </g>
-<!-- node4552492312&#45;&gt;node4552485048 -->
+<!-- node4455953688&#45;&gt;node4455946424 -->
 <g id="edge9" class="edge">
-<title>node4552492312&#45;&gt;node4552485048</title>
+<title>node4455953688&#45;&gt;node4455946424</title>
 <path fill="none" stroke="#000000" d="M544.7164,-88.9646C540.5358,-80.2569 536.0961,-71.0097 531.9502,-62.3745"/>
 <polygon fill="#000000" stroke="#000000" points="535.0764,-60.7991 527.593,-53.2991 528.766,-63.8288 535.0764,-60.7991"/>
 </g>
-<!-- node4552492312&#45;&gt;node4552491448 -->
+<!-- node4455953688&#45;&gt;node4455952824 -->
 <g id="edge10" class="edge">
-<title>node4552492312&#45;&gt;node4552491448</title>
+<title>node4455953688&#45;&gt;node4455952824</title>
 <path fill="none" stroke="#000000" d="M613.2697,-90.3828C627.5391,-80.1927 642.9803,-69.1659 656.9526,-59.188"/>
 <polygon fill="#000000" stroke="#000000" points="659.3349,-61.7876 665.4389,-53.1278 655.2668,-56.091 659.3349,-61.7876"/>
 </g>
