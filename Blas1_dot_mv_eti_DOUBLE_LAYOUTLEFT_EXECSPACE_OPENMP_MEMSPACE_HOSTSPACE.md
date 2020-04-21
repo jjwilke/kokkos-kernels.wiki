@@ -1,0 +1,1 @@
+[Dot](![Dot](https://raw.githubusercontent.com/wiki/jjwilke/kokkos-kernels/images/Blas1_dot_mv_eti_DOUBLE_LAYOUTLEFT_EXECSPACE_OPENMP_MEMSPACE_HOSTSPACE.svg "Dot FlowGraph")
