@@ -87,3 +87,6 @@ See instruction on the **[[Pull request instructions|PullRequest]]** page.
 
 SAND Number SAND2019-9491 W
 SAND Number SAND2019-3387 W
+
+## Kernels Control Flow Graphs
+For a list of instantiated kernels and the logical flow from top-level call to final kernel, see the **[[flow graphs|FlowGraphs]]** page.
